@@ -10059,16 +10059,18 @@
    }
   },
   {
-   "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-80K-SG02HP3-EU-EM6 (80 кВт, 3 фази, 6 МРРТ, HV)",
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Dyness D5.0K-LS (5 кВт, 1 фаза)",
+   "kw": 5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
    "sup": "Atmo",
    "avail": "yes",
-   "kw": 80,
-   "ph": 3,
-   "hv": true,
    "price": {
-    "cash": 5100,
-    "vat": 6120,
+    "cash": 720,
+    "vat": 864,
     "cur": "$"
    }
   },
@@ -10089,18 +10091,16 @@
    }
   },
   {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Інвертор гібридний Dyness D5.0K-LS (5 кВт, 1 фаза)",
-   "kw": 5,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-80K-SG02HP3-EU-EM6 (80 кВт, 3 фази, 6 МРРТ, HV)",
    "sup": "Atmo",
    "avail": "yes",
+   "kw": 80,
+   "ph": 3,
+   "hv": true,
    "price": {
-    "cash": 720,
-    "vat": 864,
+    "cash": 5100,
+    "vat": 6120,
     "cur": "$"
    }
   },
@@ -10121,20 +10121,6 @@
    }
   },
   {
-   "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-30K-SG02HP3-EU (30 кВт, 3 фази, 3 МРРТ, HV)",
-   "sup": "Atmo",
-   "avail": "yes",
-   "kw": 30,
-   "ph": 3,
-   "hv": true,
-   "price": {
-    "cash": 2415,
-    "vat": 2898,
-    "cur": "$"
-   }
-  },
-  {
    "cat": "apt",
    "kind": "inv",
    "model": "Інвертор гібридний Victron Energy MultiPlus 48/20k/250-100 230V (20 кВт, 1 фаза, без MPPT)",
@@ -10147,22 +10133,6 @@
    "price": {
     "cash": 2208.73,
     "vat": 2650.49,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Інвертор гібридний LuxPower SNA6000 Wide PV (6 кВт, 1 фаза)",
-   "kw": 6,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
-   "sup": "Atmo",
-   "avail": "yes",
-   "price": {
-    "cash": 500,
-    "vat": 600,
     "cur": "$"
    }
   },
@@ -10182,20 +10152,6 @@
   },
   {
    "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-25K-SG01HP3-EU-AM2 (25 кВт, 3 фази, 2 МРРТ, HV)",
-   "sup": "Atmo",
-   "avail": "yes",
-   "kw": 25,
-   "ph": 3,
-   "hv": true,
-   "price": {
-    "cash": 1800,
-    "vat": 2160,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "inv",
    "model": "Інвертор гібридний Deye SUN-15K-SG01HP3-EU-AM2 (15 кВт, 3 фази, 2 МРРТ, HV)",
    "sup": "Atmo",
    "avail": "yes",
@@ -10205,6 +10161,20 @@
    "price": {
     "cash": 1420,
     "vat": 1704,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-30K-SG02HP3-EU (30 кВт, 3 фази, 3 МРРТ, HV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": 30,
+   "ph": 3,
+   "hv": true,
+   "price": {
+    "cash": 2415,
+    "vat": 2898,
     "cur": "$"
    }
   },
@@ -10237,6 +10207,36 @@
    "price": {
     "cash": 1850.48,
     "vat": 2220.57,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-25K-SG01HP3-EU-AM2 (25 кВт, 3 фази, 2 МРРТ, HV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": 25,
+   "ph": 3,
+   "hv": true,
+   "price": {
+    "cash": 1800,
+    "vat": 2160,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний LuxPower SNA6000 Wide PV (6 кВт, 1 фаза)",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "sup": "Atmo",
+   "avail": "soon",
+   "price": {
+    "cash": 500,
+    "vat": 600,
     "cur": "$"
    }
   },
@@ -10334,20 +10334,6 @@
    }
   },
   {
-   "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-6K-SG06LP1-EU-BM2 (6 кВт, 1 фаза, 2 МРРТ, LV)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kw": 6,
-   "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 740,
-    "vat": 888,
-    "cur": "$"
-   }
-  },
-  {
    "cat": "apt",
    "kind": "inv",
    "model": "Інвертор гібридний LuxPower SNA14000 WPV (14 кВт, 1 фаза)",
@@ -10406,6 +10392,20 @@
    "price": {
     "cash": 1750,
     "vat": 2100,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-6K-SG06LP1-EU-BM2 (6 кВт, 1 фаза, 2 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 6,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 740,
+    "vat": 888,
     "cur": "$"
    }
   },
@@ -10473,20 +10473,6 @@
    }
   },
   {
-   "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-8K-SG06LP1-EU-BM3 (8 кВт, 1 фаза, 3 МРРТ, LV)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kw": 8,
-   "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 1000,
-    "vat": 1200,
-    "cur": "$"
-   }
-  },
-  {
    "cat": "apt",
    "kind": "inv",
    "model": "Інвертор гібридний LuxPower SNA2-EU-LT 14K (14 кВт, 1 фаза)",
@@ -10499,6 +10485,20 @@
    "price": {
     "cash": 975,
     "vat": 1170,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-8K-SG06LP1-EU-BM3 (8 кВт, 1 фаза, 3 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 8,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 1000,
+    "vat": 1200,
     "cur": "$"
    }
   },
@@ -11224,22 +11224,6 @@
   {
    "cat": "apt",
    "kind": "bat",
-   "model": "Акумуляторний блок Pylontech Fidus Plus Pro FB-L-16-Pro (16,08 кВт * год / 51,2 В LV)",
-   "kw": null,
-   "kwh": 16.08,
-   "volt": "48",
-   "ph": null,
-   "sup": "Atmo",
-   "avail": "yes",
-   "price": {
-    "cash": 1880,
-    "vat": 2256,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
    "model": "Акумуляторний блок Sofar BTS 5K (5,12 кВт*год / 400 В)",
    "kw": null,
    "kwh": 5.12,
@@ -11267,50 +11251,6 @@
    }
   },
   {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Акумуляторна батарея Dyness DL5.0F Heating (5,12 кВт*год/ 51,2 В)",
-   "kw": null,
-   "kwh": 5.12,
-   "volt": "48",
-   "ph": null,
-   "sup": "Atmo",
-   "avail": "yes",
-   "price": {
-    "cash": 735,
-    "vat": 882,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye SE-F12-C (11,8 кВт·год/51,2 В LV)",
-   "sup": "Atmo",
-   "avail": "yes",
-   "kwh": 11.8,
-   "hv": false,
-   "price": {
-    "cash": 1485,
-    "vat": 1782,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
-  },
-  {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye SE-F16-C (16 кВт·год/51,2 В LV)",
-   "sup": "Atmo",
-   "avail": "yes",
-   "kwh": 16,
-   "hv": false,
-   "price": {
-    "cash": 1700,
-    "vat": 2040,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
-  },
-  {
    "cat": "bat",
    "model": "Акумуляторна стійка Deye BOS-A-Rack14 для Deye BOS-A-Pack7.68",
    "sup": "Atmo",
@@ -11333,6 +11273,22 @@
    "price": {
     "cash": 1575,
     "vat": 1890,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея Dyness DL5.0F Heating (5,12 кВт*год/ 51,2 В)",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "sup": "Atmo",
+   "avail": "soon",
+   "price": {
+    "cash": 735,
+    "vat": 882,
     "cur": "$"
    }
   },
@@ -11384,6 +11340,36 @@
   },
   {
    "cat": "bat",
+   "model": "Акумуляторний блок Deye SE-F12-C (11,8 кВт·год/51,2 В LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kwh": 11.8,
+   "hv": false,
+   "price": {
+    "cash": 1485,
+    "vat": 1782,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторний блок Pylontech Fidus Plus Pro FB-L-16-Pro (16,08 кВт * год / 51,2 В LV)",
+   "kw": null,
+   "kwh": 16.08,
+   "volt": "48",
+   "ph": null,
+   "sup": "Atmo",
+   "avail": "soon",
+   "price": {
+    "cash": 1880,
+    "vat": 2256,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "bat",
    "model": "Акумуляторний блок Deye SE-F12 Max-H (12,03 кВт·год/51,2 В LV)",
    "sup": "Atmo",
    "avail": "soon",
@@ -11397,6 +11383,20 @@
   },
   {
    "cat": "bat",
+   "model": "Акумуляторний блок Deye SE-F16-C (16 кВт·год/51,2 В LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kwh": 16,
+   "hv": false,
+   "price": {
+    "cash": 1700,
+    "vat": 2040,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
+  },
+  {
+   "cat": "bat",
    "model": "Акумуляторний блок Deye SE-F16 Max-H (16 кВт·год/51,2 В LV)",
    "sup": "Atmo",
    "avail": "soon",
@@ -11407,20 +11407,6 @@
     "vat": 2220,
     "cur": "$"
    }
-  },
-  {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye HV BOS-B-Pack16-A3-Pro (BOS-B-Pro) (16,08 кВт·год/51,2 В)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kwh": 16.08,
-   "hv": true,
-   "price": {
-    "cash": 1609.99,
-    "vat": 1932,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1O2WQEq4Xekvqq_nOEvhy5pz7TEOUMzwJ/view?usp=sharing"
   },
   {
    "cat": "apt",
@@ -11469,29 +11455,17 @@
   },
   {
    "cat": "bat",
-   "model": "Комплект Deye BOS-B Pro Стійка + БМС + АКБ (10 АКБ по 16,08 = 160 кВт-год)",
+   "model": "Акумуляторний блок Deye HV BOS-B-Pack16-A3-Pro (BOS-B-Pro) (16,08 кВт·год/51,2 В)",
    "sup": "Atmo",
-   "avail": "soon",
-   "kwh": 160,
+   "avail": "no",
+   "kwh": 16.08,
    "hv": true,
    "price": {
-    "cash": 17649.94,
-    "vat": 20951.57,
+    "cash": 1609.99,
+    "vat": 1932,
     "cur": "$"
-   }
-  },
-  {
-   "cat": "bat",
-   "model": "Комплект Deye BOS-B Pro Стійка + БМС + АКБ (15 АКБ по 16,08 = 240 кВт-год)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kwh": 240,
-   "hv": true,
-   "price": {
-    "cash": 25699.9,
-    "vat": 30611.56,
-    "cur": "$"
-   }
+   },
+   "ds": "https://drive.google.com/file/d/1O2WQEq4Xekvqq_nOEvhy5pz7TEOUMzwJ/view?usp=sharing"
   },
   {
    "cat": "apt",
@@ -11586,6 +11560,19 @@
   },
   {
    "cat": "bat",
+   "model": "Комплект Deye BOS-B Pro Стійка + БМС + АКБ (10 АКБ по 16,08 = 160 кВт-год)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kwh": 160,
+   "hv": true,
+   "price": {
+    "cash": 17649.94,
+    "vat": 20951.57,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "bat",
    "model": "Система керування Deye BOS-G-PDU-2 (BMS) для Deye BOS-G-Pack5.1",
    "sup": "Atmo",
    "avail": "no",
@@ -11594,6 +11581,19 @@
    "price": {
     "cash": 800,
     "vat": 842.1,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "bat",
+   "model": "Комплект Deye BOS-B Pro Стійка + БМС + АКБ (15 АКБ по 16,08 = 240 кВт-год)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kwh": 240,
+   "hv": true,
+   "price": {
+    "cash": 25699.9,
+    "vat": 30611.56,
     "cur": "$"
    }
   },
@@ -12045,21 +12045,6 @@
   },
   {
    "cat": "pan",
-   "model": "PV модуль Longi LR8-66HVD-650M, 650Wp, Mono",
-   "sup": "Atmo",
-   "avail": "yes",
-   "watt": 650,
-   "dim": null,
-   "size": "large",
-   "price": {
-    "cash": 105.53,
-    "vat": 126.52,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/18vt_4LfNzNBPMKKYBYMTfVZ-M1-IO7AC/view"
-  },
-  {
-   "cat": "pan",
    "model": "PV модуль Longi LR7-72HVD-645, 645Wp, Mono",
    "sup": "Atmo",
    "avail": "yes",
@@ -12294,6 +12279,21 @@
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1KrqDDk1hPe9yUwIdANDqSGdayX2vowP_/view?usp=sharing"
+  },
+  {
+   "cat": "pan",
+   "model": "PV модуль Longi LR8-66HVD-650M, 650Wp, Mono",
+   "sup": "Atmo",
+   "avail": "yes",
+   "watt": 650,
+   "dim": null,
+   "size": "large",
+   "price": {
+    "cash": 105.53,
+    "vat": 126.52,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/18vt_4LfNzNBPMKKYBYMTfVZ-M1-IO7AC/view"
   },
   {
    "cat": "pan",
@@ -14617,7 +14617,7 @@
    "cat": "inv",
    "model": "Deye Система зберігання енергії P100-6-H FoxESS Avocado logo (Гібридний інвертор (6 кВт, 1 фаза, 3 MPPT), Акумуляторна батарея 10 кВт, BMS)",
    "sup": "Price H",
-   "avail": "yes",
+   "avail": "soon",
    "kw": 6,
    "ph": 1,
    "hv": false,
@@ -16724,9 +16724,9 @@
    "volt": "48",
    "ph": null,
    "sup": "Avtonomka",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
-    "cash": 710,
+    "cash": 720,
     "cur": "$"
    }
   },
