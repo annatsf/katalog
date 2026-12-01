@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -2091,7 +2091,7 @@
    "volt": "48",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "yes"
+   "avail": "no"
   },
   {
    "cat": "apt",
@@ -2113,7 +2113,7 @@
    "volt": "48",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "yes"
+   "avail": "no"
   },
   {
    "cat": "apt",
@@ -2124,7 +2124,7 @@
    "volt": "hv",
    "ph": 3,
    "sup": "YugTorg",
-   "avail": "yes"
+   "avail": "no"
   },
   {
    "cat": "apt",
@@ -3208,7 +3208,7 @@
    "volt": "48",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "no",
    "price": {
     "cash": 440,
     "cur": "у.е.",
@@ -3272,7 +3272,7 @@
    "volt": "48",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "price": {
     "cash": 470,
     "cur": "у.е.",
@@ -3641,7 +3641,7 @@
    "volt": "12",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 160,
     "cur": "у.е.",
@@ -6430,7 +6430,7 @@
    "cat": "bat",
    "model": "Аккумулятор FelicityESS LiFePO4 FLA24171-EU 25.6V 171Ah, BMS 120/150A@8S, 4.4kWh, до 15 parallel, CAN&RS485, IP21, 6000Cycles, 482*433*194mm, 39KG",
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "soon",
    "kwh": 4.4,
    "hv": false,
    "price": {
@@ -6543,13 +6543,13 @@
   {
    "cat": "apt",
    "kind": "bat",
-   "model": "Аккумуляторная батарея Must LiFePO4 LP16-24200 25.6V 200Ah, 5,12kWh, BMS100A@8S, CAN2.0/RS232/RS485, 6000 cycles, 450*445*227,44kg",
+   "model": "Аккумуляторная батарея Must LiFePO4 LP16-24200 25.6V 200Ah, 5,12kWh, BMS100A@8S WI-FI, CAN2.0/RS232/RS485, 6000 cycles, 450*445*227,44kg",
    "kw": null,
    "kwh": 5.12,
    "volt": "24",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 850,
     "cur": "у.е.",
@@ -7013,7 +7013,7 @@
    "cat": "bat",
    "model": "Аккумулятор FelicityESS LiFePO4 FLA48280-EU 51.2V 280Ah, BMS 150/300A@16S, 14.3kWh, до 15 parallel, CAN&RS485, IP21, 6000Cycles, 480*1100*300mm, 135KG",
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "no",
    "kwh": 14.3,
    "hv": false,
    "price": {
@@ -8707,7 +8707,7 @@
    "volt": null,
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 240,
     "cur": "у.е.",
@@ -9044,7 +9044,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "soon",
    "price": {
     "cash": 510,
     "cur": "у.е.",
@@ -9140,7 +9140,7 @@
    "volt": "hv",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 600,
     "cur": "у.е.",
@@ -9311,7 +9311,7 @@
    "volt": "hv",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "price": {
     "cash": 850,
     "cur": "у.е.",
@@ -9525,7 +9525,7 @@
    "volt": "hv",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 850,
     "cur": "у.е.",
@@ -10029,6 +10029,22 @@
   {
    "cat": "apt",
    "kind": "inv",
+   "model": "Інвертор гібридний Solis S6-EH1P5K-L-PLUS (5 кВт, 1 фаза, 2 МРРТ, LV)",
+   "kw": 5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "sup": "Atmo",
+   "avail": "yes",
+   "price": {
+    "cash": 730,
+    "vat": 876,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
    "model": "Інвертор гібридний Dyness D8.0K-LS (8 кВт, 1 фаза)",
    "kw": 8,
    "kwh": null,
@@ -10061,6 +10077,22 @@
   {
    "cat": "apt",
    "kind": "inv",
+   "model": "Інвертор гібридний LuxPower SNA PRO-EU 6.5K (6,5 кВт, 1 фаза)",
+   "kw": 6.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "sup": "Atmo",
+   "avail": "yes",
+   "price": {
+    "cash": 625,
+    "vat": 750,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
    "model": "Інвертор гібридний Dyness D5.0K-LS (5 кВт, 1 фаза)",
    "kw": 5,
    "kwh": null,
@@ -10071,6 +10103,38 @@
    "price": {
     "cash": 720,
     "vat": 864,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/6k5/100-50 230V GX (6 кВт, 1 фаза, без MPPT)",
+   "kw": 5.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "sup": "Atmo",
+   "avail": "yes",
+   "price": {
+    "cash": 819.23,
+    "vat": 963.8,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus 48/20k/250-100 230V (20 кВт, 1 фаза, без MPPT)",
+   "kw": 16,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "sup": "Atmo",
+   "avail": "yes",
+   "price": {
+    "cash": 2202.09,
+    "vat": 2642.51,
     "cur": "$"
    }
   },
@@ -10091,22 +10155,6 @@
   {
    "cat": "apt",
    "kind": "inv",
-   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/6k5/100-50 230V GX (6 кВт, 1 фаза, без MPPT)",
-   "kw": 5.5,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
-   "sup": "Atmo",
-   "avail": "yes",
-   "price": {
-    "cash": 821.7,
-    "vat": 966.71,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
    "model": "Інвертор гібридний Dyness D6.0K-LS (6 кВт, 1 фаза)",
    "kw": 6,
    "kwh": null,
@@ -10117,22 +10165,6 @@
    "price": {
     "cash": 740,
     "vat": 888,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Інвертор гібридний Victron Energy MultiPlus 48/20k/250-100 230V (20 кВт, 1 фаза, без MPPT)",
-   "kw": 16,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
-   "sup": "Atmo",
-   "avail": "yes",
-   "price": {
-    "cash": 2208.73,
-    "vat": 2650.49,
     "cur": "$"
    }
   },
@@ -10152,6 +10184,20 @@
   },
   {
    "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-25K-SG01HP3-EU-AM2 (25 кВт, 3 фази, 2 МРРТ, HV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": 25,
+   "ph": 3,
+   "hv": true,
+   "price": {
+    "cash": 1800,
+    "vat": 2160,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
    "model": "Інвертор гібридний Deye SUN-15K-SG01HP3-EU-AM2 (15 кВт, 3 фази, 2 МРРТ, HV)",
    "sup": "Atmo",
    "avail": "yes",
@@ -10161,20 +10207,6 @@
    "price": {
     "cash": 1420,
     "vat": 1704,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-16K-SG01LP1-EU-AM3-P (16 кВт, 1 фаза, 3 МРРТ, LV)",
-   "sup": "Atmo",
-   "avail": "yes",
-   "kw": 16,
-   "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 1760,
-    "vat": 2112,
     "cur": "$"
    }
   },
@@ -10189,8 +10221,8 @@
    "sup": "Atmo",
    "avail": "yes",
    "price": {
-    "cash": 2361.02,
-    "vat": 2833.23,
+    "cash": 2353.92,
+    "vat": 2824.7,
     "cur": "$"
    }
   },
@@ -10205,22 +10237,24 @@
    "sup": "Atmo",
    "avail": "yes",
    "price": {
-    "cash": 1850.48,
-    "vat": 2220.57,
+    "cash": 1844.91,
+    "vat": 2213.88,
     "cur": "$"
    }
   },
   {
-   "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-30K-SG02HP3-EU (30 кВт, 3 фази, 3 МРРТ, HV)",
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Sofar HYD 20KTL-3PH (20 кВт, 3 фази, 2 MPPT)",
+   "kw": 20,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 3,
    "sup": "Atmo",
    "avail": "yes",
-   "kw": 30,
-   "ph": 3,
-   "hv": true,
    "price": {
-    "cash": 2415,
-    "vat": 2898,
+    "cash": 1000,
+    "vat": 1958.4,
     "cur": "$"
    }
   },
@@ -10240,20 +10274,6 @@
    "ds": "https://drive.google.com/file/d/1WJygXNdcUWrtCPcCqOQH5CmbOdM6nDnY/view?usp=sharing"
   },
   {
-   "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-25K-SG01HP3-EU-AM2 (25 кВт, 3 фази, 2 МРРТ, HV)",
-   "sup": "Atmo",
-   "avail": "yes",
-   "kw": 25,
-   "ph": 3,
-   "hv": true,
-   "price": {
-    "cash": 1800,
-    "vat": 2160,
-    "cur": "$"
-   }
-  },
-  {
    "cat": "apt",
    "kind": "inv",
    "model": "Інвертор гібридний LuxPower SNA6000 Wide PV (6 кВт, 1 фаза)",
@@ -10266,38 +10286,6 @@
    "price": {
     "cash": 500,
     "vat": 600,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Інвертор гібридний LuxPower SNA PRO-EU 6.5K (6,5 кВт, 1 фаза)",
-   "kw": 6.5,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
-   "sup": "Atmo",
-   "avail": "soon",
-   "price": {
-    "cash": 625,
-    "vat": 750,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Інвертор гібридний Solis S6-EH1P5K-L-PLUS (5 кВт, 1 фаза, 2 МРРТ, LV)",
-   "kw": 5,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
-   "sup": "Atmo",
-   "avail": "soon",
-   "price": {
-    "cash": 730,
-    "vat": 876,
     "cur": "$"
    }
   },
@@ -10379,6 +10367,20 @@
    }
   },
   {
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-16K-SG01LP1-EU-AM3-P (16 кВт, 1 фаза, 3 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 16,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 1760,
+    "vat": 2112,
+    "cur": "$"
+   }
+  },
+  {
    "cat": "apt",
    "kind": "inv",
    "model": "Інвертор гібридний Solis S6-EH3P12K02-NV-YD-L (12 кВт, 3 фази, 2 МРРТ, LV)",
@@ -10412,15 +10414,15 @@
   },
   {
    "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-6K-SG06LP1-EU-BM2 (6 кВт, 1 фаза, 2 МРРТ, LV)",
+   "model": "Інвертор гібридний Deye SUN-30K-SG02HP3-EU (30 кВт, 3 фази, 3 МРРТ, HV)",
    "sup": "Atmo",
    "avail": "soon",
-   "kw": 6,
-   "ph": 1,
-   "hv": false,
+   "kw": 30,
+   "ph": 3,
+   "hv": true,
    "price": {
-    "cash": 740,
-    "vat": 888,
+    "cash": 2415,
+    "vat": 2898,
     "cur": "$"
    }
   },
@@ -10435,8 +10437,8 @@
    "sup": "Atmo",
    "avail": "soon",
    "price": {
-    "cash": 690.23,
-    "vat": 812.03,
+    "cash": 688.16,
+    "vat": 809.59,
     "cur": "$"
    }
   },
@@ -10467,22 +10469,8 @@
    "sup": "Atmo",
    "avail": "soon",
    "price": {
-    "cash": 1325.69,
-    "vat": 1590.83,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-8K-SG06LP1-EU-BM3 (8 кВт, 1 фаза, 3 МРРТ, LV)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kw": 8,
-   "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 1000,
-    "vat": 1200,
+    "cash": 1321.69,
+    "vat": 1586.03,
     "cur": "$"
    }
   },
@@ -10499,6 +10487,34 @@
    "price": {
     "cash": 975,
     "vat": 1170,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-6K-SG06LP1-EU-BM2 (6 кВт, 1 фаза, 2 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 6,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 740,
+    "vat": 888,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-8K-SG06LP1-EU-BM3 (8 кВт, 1 фаза, 3 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 8,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 1000,
+    "vat": 1200,
     "cur": "$"
    }
   },
@@ -10560,6 +10576,22 @@
    }
   },
   {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/4k5/55-32 230V GX (4 кВт, 1 фаза, без MPPT)",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "sup": "Atmo",
+   "avail": "no",
+   "price": {
+    "cash": 639,
+    "vat": 751.77,
+    "cur": "$"
+   }
+  },
+  {
    "cat": "inv",
    "model": "Інвертор гібридний Deye SUN-12K-SG02LP1-EU-AM3-PLUS (12 кВт, 1 фаза, 3 МРРТ, LV)",
    "sup": "Atmo",
@@ -10573,22 +10605,6 @@
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1_2IJVisGWHWa-_OaFEXJv5Z1QKdz5iT_/view?usp=sharing"
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/4k5/55-32 230V GX (4 кВт, 1 фаза, без MPPT)",
-   "kw": 4,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
-   "sup": "Atmo",
-   "avail": "no",
-   "price": {
-    "cash": 640.93,
-    "vat": 754.04,
-    "cur": "$"
-   }
   },
   {
    "cat": "inv",
@@ -10615,24 +10631,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 503.98,
-    "vat": 592.92,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Інвертор гібридний Sofar HYD 20KTL-3PH (20 кВт, 3 фази, 2 MPPT)",
-   "kw": 20,
-   "kwh": null,
-   "volt": "hv",
-   "ph": 3,
-   "sup": "Atmo",
-   "avail": "no",
-   "price": {
-    "cash": 1000,
-    "vat": 1958.4,
+    "cash": 502.47,
+    "vat": 591.13,
     "cur": "$"
    }
   },
@@ -10647,8 +10647,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 1796.79,
-    "vat": 2156.14,
+    "cash": 1791.38,
+    "vat": 2149.66,
     "cur": "$"
    }
   },
@@ -10663,8 +10663,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 734.06,
-    "vat": 863.6,
+    "cash": 731.85,
+    "vat": 861,
     "cur": "$"
    }
   },
@@ -10679,8 +10679,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 629.97,
-    "vat": 741.15,
+    "cash": 628.07,
+    "vat": 738.91,
     "cur": "$"
    }
   },
@@ -10695,8 +10695,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 542.33,
-    "vat": 638.03,
+    "cash": 540.69,
+    "vat": 636.11,
     "cur": "$"
    }
   },
@@ -10718,22 +10718,6 @@
   {
    "cat": "apt",
    "kind": "inv",
-   "model": "Інвертор гібридниій Victron Energy MultiPlus-II 48/3000/35-32 230V (3 кВА/2,4 кВт, 1 фаза, без MPPT)",
-   "kw": 2.4,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
-   "sup": "Atmo",
-   "avail": "no",
-   "price": {
-    "cash": 403.25,
-    "vat": 483.9,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
    "model": "Інвертор гібридний Victron Energy Quattro 48/8000/110-100/100 (8 кВА/6,5 кВт, 1 фаза, без MPPT)",
    "kw": 6.5,
    "kwh": null,
@@ -10742,8 +10726,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 1506.46,
-    "vat": 1807.75,
+    "cash": 1501.92,
+    "vat": 1802.31,
     "cur": "$"
    }
   },
@@ -10758,8 +10742,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 629.97,
-    "vat": 741.15,
+    "cash": 628.07,
+    "vat": 738.91,
     "cur": "$"
    }
   },
@@ -10774,8 +10758,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 1322.94,
-    "vat": 1587.54,
+    "cash": 1318.96,
+    "vat": 1582.76,
     "cur": "$"
    }
   },
@@ -10806,8 +10790,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 1109.85,
-    "vat": 1331.82,
+    "cash": 1106.5,
+    "vat": 1327.81,
     "cur": "$"
    }
   },
@@ -10822,8 +10806,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 898.4,
-    "vat": 1078.08,
+    "cash": 895.7,
+    "vat": 1074.83,
     "cur": "$"
    }
   },
@@ -10838,8 +10822,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 1409.9,
-    "vat": 1691.89,
+    "cash": 1405.66,
+    "vat": 1686.8,
     "cur": "$"
    }
   },
@@ -10854,8 +10838,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 1136.42,
-    "vat": 1363.69,
+    "cash": 1132.99,
+    "vat": 1359.58,
     "cur": "$"
    }
   },
@@ -10870,8 +10854,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 1224.82,
-    "vat": 1469.78,
+    "cash": 1221.13,
+    "vat": 1465.36,
     "cur": "$"
    }
   },
@@ -10886,8 +10870,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 1360.1,
-    "vat": 1632.13,
+    "cash": 1356.01,
+    "vat": 1627.21,
     "cur": "$"
    }
   },
@@ -10902,8 +10886,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 1517.13,
-    "vat": 1820.56,
+    "cash": 1512.57,
+    "vat": 1815.08,
     "cur": "$"
    }
   },
@@ -10933,8 +10917,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 4476.36,
-    "vat": 5371.63,
+    "cash": 4462.89,
+    "vat": 5355.47,
     "cur": "$"
    }
   },
@@ -10949,8 +10933,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 3597.5,
-    "vat": 4317.01,
+    "cash": 3586.68,
+    "vat": 4304.02,
     "cur": "$"
    }
   },
@@ -10965,8 +10949,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 3848.49,
-    "vat": 4618.19,
+    "cash": 3836.92,
+    "vat": 4604.3,
     "cur": "$"
    }
   },
@@ -10981,8 +10965,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 4099.48,
-    "vat": 4919.38,
+    "cash": 4087.14,
+    "vat": 4904.57,
     "cur": "$"
    }
   },
@@ -11026,8 +11010,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 2583.98,
-    "vat": 3100.78,
+    "cash": 2576.21,
+    "vat": 3091.45,
     "cur": "$"
    }
   },
@@ -11042,8 +11026,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 2977.6,
-    "vat": 3573.12,
+    "cash": 2968.64,
+    "vat": 3562.37,
     "cur": "$"
    }
   },
@@ -11058,8 +11042,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 4875.44,
-    "vat": 5118.67,
+    "cash": 4860.77,
+    "vat": 5103.26,
     "cur": "$"
    }
   },
@@ -11074,8 +11058,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 6299.73,
-    "vat": 6625.12,
+    "cash": 6280.77,
+    "vat": 6605.19,
     "cur": "$"
    }
   },
@@ -11090,8 +11074,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 6957.09,
-    "vat": 7278.1,
+    "cash": 6936.15,
+    "vat": 7256.2,
     "cur": "$"
    }
   },
@@ -11106,8 +11090,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 8600.49,
-    "vat": 9009.16,
+    "cash": 8574.61,
+    "vat": 8982.05,
     "cur": "$"
    }
   },
@@ -11122,8 +11106,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 3615.49,
-    "vat": 4338.59,
+    "cash": 3604.61,
+    "vat": 4325.53,
     "cur": "$"
    }
   },
@@ -11159,6 +11143,22 @@
   },
   {
    "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридниій Victron Energy MultiPlus-II 48/3000/35-32 230V (3 кВА/2,4 кВт, 1 фаза, без MPPT)",
+   "kw": 2.4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "sup": "Atmo",
+   "avail": "no",
+   "price": {
+    "cash": 402.03,
+    "vat": 482.43,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
    "kind": "kit",
    "model": "Комплект трифазної гібридної системи Fronius Verto 20.0 Plus SPD 1+2 + Reserva Pro 24,0 + дод. компл. (20 кВт / 24 кВт-год)",
    "kw": 20,
@@ -11168,8 +11168,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 14993.35,
-    "vat": 14993.35,
+    "cash": 14948.23,
+    "vat": 14948.23,
     "cur": "$"
    }
   },
@@ -11184,8 +11184,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 18317.96,
-    "vat": 18317.96,
+    "cash": 18262.84,
+    "vat": 18262.84,
     "cur": "$"
    }
   },
@@ -11224,6 +11224,35 @@
   {
    "cat": "apt",
    "kind": "bat",
+   "model": "Акумуляторна батарея Dyness DL5.0F Heating (5,12 кВт*год/ 51,2 В)",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "sup": "Atmo",
+   "avail": "yes",
+   "price": {
+    "cash": 735,
+    "vat": 882,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "bat",
+   "model": "Акумуляторний блок Deye GB-W-Pack12-2-A3 (12,03 кВт·год/51,2 В HV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kwh": 12.03,
+   "hv": true,
+   "price": {
+    "cash": 1575,
+    "vat": 1890,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
    "model": "Акумуляторний блок Pylontech Fidus Plus Pro FB-L-16-Pro (16,08 кВт * год / 51,2 В LV)",
    "kw": null,
    "kwh": 16.08,
@@ -11234,22 +11263,6 @@
    "price": {
     "cash": 1880,
     "vat": 2256,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Акумуляторна батарея LuxPower Li-5 (5,12 кВт*год/ 51,2 В)",
-   "kw": null,
-   "kwh": 5.12,
-   "volt": "48",
-   "ph": null,
-   "sup": "Atmo",
-   "avail": "yes",
-   "price": {
-    "cash": 795,
-    "vat": 954,
     "cur": "$"
    }
   },
@@ -11265,6 +11278,20 @@
     "vat": 368.42,
     "cur": "$"
    }
+  },
+  {
+   "cat": "bat",
+   "model": "Акумуляторний блок Deye LV SE-F5 Pro-C (5,12 кВт·год/51,2 В)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kwh": 5.12,
+   "hv": false,
+   "price": {
+    "cash": 745,
+    "vat": 894,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/13XgNTbMR14KwYPdPGNOn0R_AVzgw7Y-p/view?usp=sharing"
   },
   {
    "cat": "apt",
@@ -11313,45 +11340,30 @@
   },
   {
    "cat": "bat",
-   "model": "Акумуляторний блок Deye SE-F16-C (16 кВт·год/51,2 В LV)",
+   "model": "Акумуляторний блок Deye SE-G5.1 Pro-B (5,12 кВт·год/51,2 В)",
    "sup": "Atmo",
    "avail": "yes",
-   "kwh": 16,
+   "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 1700,
-    "vat": 2040,
+    "cash": 755,
+    "vat": 906,
     "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
-  },
-  {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye SE-F12-C (11,8 кВт·год/51,2 В LV)",
-   "sup": "Atmo",
-   "avail": "yes",
-   "kwh": 11.8,
-   "hv": false,
-   "price": {
-    "cash": 1485,
-    "vat": 1782,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
+   }
   },
   {
    "cat": "apt",
    "kind": "bat",
-   "model": "Акумуляторна батарея Dyness DL5.0F Heating (5,12 кВт*год/ 51,2 В)",
+   "model": "Акумуляторна батарея LuxPower Li-5 (5,12 кВт*год/ 51,2 В)",
    "kw": null,
    "kwh": 5.12,
    "volt": "48",
    "ph": null,
    "sup": "Atmo",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
-    "cash": 735,
-    "vat": 882,
+    "cash": 795,
+    "vat": 954,
     "cur": "$"
    }
   },
@@ -11372,20 +11384,6 @@
    }
   },
   {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye LV SE-F5 Pro-C (5,12 кВт·год/51,2 В)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kwh": 5.12,
-   "hv": false,
-   "price": {
-    "cash": 745,
-    "vat": 894,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/13XgNTbMR14KwYPdPGNOn0R_AVzgw7Y-p/view?usp=sharing"
-  },
-  {
    "cat": "apt",
    "kind": "bat",
    "model": "Акумуляторна батарея Solis IntelliHome-5kWh-OD (5,12 кВт·год/ 51,2 В LV)",
@@ -11403,6 +11401,20 @@
   },
   {
    "cat": "bat",
+   "model": "Акумуляторний блок Deye SE-F12-C (11,8 кВт·год/51,2 В LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kwh": 11.8,
+   "hv": false,
+   "price": {
+    "cash": 1485,
+    "vat": 1782,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
+  },
+  {
+   "cat": "bat",
    "model": "Акумуляторний блок Deye SE-F12 Max-H (12,03 кВт·год/51,2 В LV)",
    "sup": "Atmo",
    "avail": "soon",
@@ -11411,19 +11423,6 @@
    "price": {
     "cash": 1600,
     "vat": 1920,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye SE-F16 Max-H (16 кВт·год/51,2 В LV)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kwh": 16,
-   "hv": false,
-   "price": {
-    "cash": 1850,
-    "vat": 2220,
     "cur": "$"
    }
   },
@@ -11440,6 +11439,19 @@
    "price": {
     "cash": 725,
     "vat": 870,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "bat",
+   "model": "Акумуляторний блок Deye SE-F16 Max-H (16 кВт·год/51,2 В LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kwh": 16,
+   "hv": false,
+   "price": {
+    "cash": 1850,
+    "vat": 2220,
     "cur": "$"
    }
   },
@@ -11476,7 +11488,7 @@
    "cat": "bat",
    "model": "Акумуляторний блок Deye HV BOS-B-Pack16-A3-Pro (BOS-B-Pro) (16,08 кВт·год/51,2 В)",
    "sup": "Atmo",
-   "avail": "no",
+   "avail": "soon",
    "kwh": 16.08,
    "hv": true,
    "price": {
@@ -11485,6 +11497,20 @@
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1O2WQEq4Xekvqq_nOEvhy5pz7TEOUMzwJ/view?usp=sharing"
+  },
+  {
+   "cat": "bat",
+   "model": "Акумуляторний блок Deye SE-F16-C (16 кВт·год/51,2 В LV)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kwh": 16,
+   "hv": false,
+   "price": {
+    "cash": 1700,
+    "vat": 2040,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
   },
   {
    "cat": "apt",
@@ -11517,19 +11543,6 @@
    "ds": "https://drive.google.com/file/d/1KBwYAD5N_fOxcBkx5w4ItK2lm46XXc5C/view?usp=sharing"
   },
   {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye GB-W-Pack12-2-A3 (12,03 кВт·год/51,2 В HV)",
-   "sup": "Atmo",
-   "avail": "no",
-   "kwh": 12.03,
-   "hv": true,
-   "price": {
-    "cash": 1575,
-    "vat": 1890,
-    "cur": "$"
-   }
-  },
-  {
    "cat": "apt",
    "kind": "bat",
    "model": "Акумуляторна батарея Dyness Powerbrick Plus (16,07 кВт*год / 51,2 В LV)",
@@ -11558,19 +11571,6 @@
    "price": {
     "cash": 760,
     "vat": 912,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye SE-G5.1 Pro-B (5,12 кВт·год/51,2 В)",
-   "sup": "Atmo",
-   "avail": "no",
-   "kwh": 5.12,
-   "hv": false,
-   "price": {
-    "cash": 755,
-    "vat": 906,
     "cur": "$"
    }
   },
@@ -11667,8 +11667,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 1153.59,
-    "vat": 1214.3,
+    "cash": 1150.13,
+    "vat": 1210.65,
     "cur": "$"
    }
   },
@@ -11683,8 +11683,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 3379.03,
-    "vat": 3556.86,
+    "cash": 3368.86,
+    "vat": 3546.15,
     "cur": "$"
    }
   },
@@ -11699,8 +11699,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 4532.63,
-    "vat": 4771.16,
+    "cash": 4518.99,
+    "vat": 4756.8,
     "cur": "$"
    }
   },
@@ -11715,8 +11715,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 5686.22,
-    "vat": 5985.46,
+    "cash": 5669.12,
+    "vat": 5967.44,
     "cur": "$"
    }
   },
@@ -11731,8 +11731,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 6839.81,
-    "vat": 7199.76,
+    "cash": 6819.24,
+    "vat": 7178.09,
     "cur": "$"
    }
   },
@@ -11779,8 +11779,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 6540.05,
-    "vat": 6884.24,
+    "cash": 6520.38,
+    "vat": 6863.53,
     "cur": "$"
    }
   },
@@ -11795,8 +11795,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 8311.32,
-    "vat": 8748.73,
+    "cash": 8286.31,
+    "vat": 8722.4,
     "cur": "$"
    }
   },
@@ -11811,8 +11811,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 10082.58,
-    "vat": 10613.21,
+    "cash": 10052.24,
+    "vat": 10581.28,
     "cur": "$"
    }
   },
@@ -11827,8 +11827,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 11853.85,
-    "vat": 12477.69,
+    "cash": 11818.18,
+    "vat": 12440.15,
     "cur": "$"
    }
   },
@@ -11843,8 +11843,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 13625.11,
-    "vat": 14342.18,
+    "cash": 13584.11,
+    "vat": 14299.02,
     "cur": "$"
    }
   },
@@ -11859,8 +11859,8 @@
    "sup": "Atmo",
    "avail": "no",
    "price": {
-    "cash": 15396.37,
-    "vat": 16206.66,
+    "cash": 15350.05,
+    "vat": 16157.9,
     "cur": "$"
    }
   },
@@ -11941,33 +11941,17 @@
   },
   {
    "cat": "pan",
-   "model": "PV модуль JA Solar JAM54D40 465/LR, 465Wp, Mono (Black Frame)",
+   "model": "PV модуль JA Solar JAM66D45-640/LB 640 Wp, Bificial, n-type",
    "sup": "Atmo",
    "avail": "yes",
-   "watt": 465,
-   "dim": null,
-   "size": "small",
-   "price": {
-    "cash": 73.92,
-    "vat": 88.54,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1v2BaDhnuYO_-CSBHEQ8NCI36txrRnEUI/view?usp=sharing"
-  },
-  {
-   "cat": "pan",
-   "model": "PV модуль Tongwei Solar TWMNH-54HD505 505Wp N-Type Bifacial (Black Frame)",
-   "sup": "Atmo",
-   "avail": "yes",
-   "watt": 505,
+   "watt": 640,
    "dim": null,
    "size": "large",
    "price": {
-    "cash": 78.12,
-    "vat": 94.01,
+    "cash": 94.11,
+    "vat": 113.15,
     "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1tU7-uDjmKbkLuh3odAKqrrAgoQLJYddO/view?usp=sharing"
+   }
   },
   {
    "cat": "pan",
@@ -11986,6 +11970,36 @@
   },
   {
    "cat": "pan",
+   "model": "PV модуль Tongwei Solar TWMNH-54HD505 505Wp N-Type Bifacial (Black Frame)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "watt": 505,
+   "dim": null,
+   "size": "large",
+   "price": {
+    "cash": 78.12,
+    "vat": 94.01,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1tU7-uDjmKbkLuh3odAKqrrAgoQLJYddO/view?usp=sharing"
+  },
+  {
+   "cat": "pan",
+   "model": "PV модуль JA Solar JAM54D40 465/LR, 465Wp, Mono (Black Frame)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "watt": 465,
+   "dim": null,
+   "size": "small",
+   "price": {
+    "cash": 73.92,
+    "vat": 88.54,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1v2BaDhnuYO_-CSBHEQ8NCI36txrRnEUI/view?usp=sharing"
+  },
+  {
+   "cat": "pan",
    "model": "PV модуль JA Solar JAM54D41-460/LR 460Wp, Mono",
    "sup": "Atmo",
    "avail": "yes",
@@ -11998,21 +12012,6 @@
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1v2BaDhnuYO_-CSBHEQ8NCI36txrRnEUI/view?usp=sharing"
-  },
-  {
-   "cat": "pan",
-   "model": "PV модуль Longi LR8-66HVD-655M, 655Wp, Mono",
-   "sup": "Atmo",
-   "avail": "yes",
-   "watt": 655,
-   "dim": null,
-   "size": "large",
-   "price": {
-    "cash": 107.46,
-    "vat": 129.17,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1XX1WB0Pvjqllv5qle992UKZGPpRZawKt/view"
   },
   {
    "cat": "pan",
@@ -12031,6 +12030,21 @@
   },
   {
    "cat": "pan",
+   "model": "PV модуль Longi LR8-66HVD-655M, 655Wp, Mono",
+   "sup": "Atmo",
+   "avail": "yes",
+   "watt": 655,
+   "dim": null,
+   "size": "large",
+   "price": {
+    "cash": 107.46,
+    "vat": 129.17,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1XX1WB0Pvjqllv5qle992UKZGPpRZawKt/view"
+  },
+  {
+   "cat": "pan",
    "model": "PV модуль JA Solar JAM54D41-455/LB 455Wp, Mono",
    "sup": "Atmo",
    "avail": "yes",
@@ -12042,21 +12056,6 @@
     "vat": 88.45,
     "cur": "$"
    }
-  },
-  {
-   "cat": "pan",
-   "model": "PV модуль Longi LR7-72HVD-645, 645Wp, Mono",
-   "sup": "Atmo",
-   "avail": "yes",
-   "watt": 645,
-   "dim": null,
-   "size": "large",
-   "price": {
-    "cash": 103.2,
-    "vat": 123.84,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/175_x5KQCxPrSXWAaVIkPfa6s-vgm04YV/view?usp=sharing"
   },
   {
    "cat": "pan",
@@ -12072,6 +12071,21 @@
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/14HZbWaJUktBDd2UzPSl7ZHOCvaeOSk2X/view?usp=sharing"
+  },
+  {
+   "cat": "pan",
+   "model": "PV модуль Longi LR7-72HVD-645, 645Wp, Mono",
+   "sup": "Atmo",
+   "avail": "yes",
+   "watt": 645,
+   "dim": null,
+   "size": "large",
+   "price": {
+    "cash": 103.2,
+    "vat": 123.84,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/175_x5KQCxPrSXWAaVIkPfa6s-vgm04YV/view?usp=sharing"
   },
   {
    "cat": "pan",
@@ -12382,20 +12396,6 @@
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1AbwcWmCHFu9JeLwTtWZ1nMq0zICzerp8/view"
-  },
-  {
-   "cat": "pan",
-   "model": "PV модуль JA Solar JAM66D45-640/LB 640 Wp, Bificial, n-type",
-   "sup": "Atmo",
-   "avail": "soon",
-   "watt": 640,
-   "dim": null,
-   "size": "large",
-   "price": {
-    "cash": 94.11,
-    "vat": 113.15,
-    "cur": "$"
-   }
   },
   {
    "cat": "pan",
@@ -12768,7 +12768,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 870,
+    "cash": 850,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1YHCxJQRYnJ22ErJt5DtO5X7xYQk78zOs/view?usp=sharing"
@@ -12782,7 +12782,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 850,
+    "cash": 830,
     "cur": "$"
    }
   },
@@ -12795,7 +12795,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1140,
+    "cash": 1070,
     "cur": "$"
    }
   },
@@ -12803,7 +12803,7 @@
    "cat": "inv",
    "model": "Deye SUN-10K-SG06LP1-EU",
    "sup": "Sakoenergy",
-   "avail": "yes",
+   "avail": "soon",
    "kw": 10,
    "ph": 1,
    "hv": false,
@@ -12821,20 +12821,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1630,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "inv",
-   "model": "Deye SUN-14K-SG01LP1-EU",
-   "sup": "Sakoenergy",
-   "avail": "yes",
-   "kw": 14,
-   "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 1770,
+    "cash": 1580,
     "cur": "$"
    }
   },
@@ -12860,7 +12847,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1480,
+    "cash": 1460,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1WJygXNdcUWrtCPcCqOQH5CmbOdM6nDnY/view?usp=sharing"
@@ -12888,7 +12875,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1920,
+    "cash": 1820,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
@@ -12902,7 +12889,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 2250,
+    "cash": 2220,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
@@ -12947,7 +12934,7 @@
    "ph": 3,
    "hv": true,
    "price": {
-    "cash": 5450,
+    "cash": 5370,
     "cur": "$"
    }
   },
@@ -13030,7 +13017,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 790,
+    "cash": 770,
     "cur": "$"
    }
   },
@@ -13042,7 +13029,7 @@
    "kwh": 12,
    "hv": false,
    "price": {
-    "cash": 1520,
+    "cash": 1500,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
@@ -13055,7 +13042,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1780,
+    "cash": 1760,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
@@ -13068,7 +13055,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1920,
+    "cash": 1900,
     "cur": "$"
    }
   },
@@ -13080,7 +13067,7 @@
    "kwh": 5,
    "hv": false,
    "price": {
-    "cash": 790,
+    "cash": 770,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13XgNTbMR14KwYPdPGNOn0R_AVzgw7Y-p/view?usp=sharing"
@@ -13807,7 +13794,7 @@
    "volt": "48",
    "ph": null,
    "sup": "SunRise",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 720,
     "cur": "$"
@@ -13822,7 +13809,7 @@
    "volt": "48",
    "ph": null,
    "sup": "SunRise",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 1700,
     "cur": "$"
@@ -13899,7 +13886,8 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 1690
+    "cash": 1690,
+    "vat": 2000
    },
    "ds": "https://drive.google.com/file/d/1O2WQEq4Xekvqq_nOEvhy5pz7TEOUMzwJ/view?usp=sharing"
   },
@@ -15050,7 +15038,7 @@
    "volt": "48",
    "ph": 1,
    "sup": "Solarity",
-   "avail": "yes",
+   "avail": "soon",
    "price": {
     "cash": 645,
     "vat": 694,
@@ -15098,7 +15086,7 @@
    "volt": "48",
    "ph": 1,
    "sup": "Solarity",
-   "avail": "yes",
+   "avail": "soon",
    "price": {
     "cash": 1731,
     "vat": 1862,
@@ -15178,7 +15166,7 @@
    "volt": "48",
    "ph": 1,
    "sup": "Solarity",
-   "avail": "yes",
+   "avail": "no",
    "price": {
     "cash": 1311,
     "vat": 1410,
@@ -15579,7 +15567,7 @@
    "kwh": null,
    "hv": false,
    "price": {
-    "cash": 828,
+    "cash": 806,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13XgNTbMR14KwYPdPGNOn0R_AVzgw7Y-p/view?usp=sharing"
@@ -16776,7 +16764,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 450,
+    "cash": 430,
     "cur": "$"
    }
   },
@@ -16866,7 +16854,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1730,
+    "cash": 1720,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
@@ -17007,13 +16995,13 @@
   },
   {
    "cat": "bat",
-   "model": "Felicity FLA24100 PG2 25.6V 100Ah",
+   "model": "Felicity FLA24100 PG2 25.6V 100Ah LiFePO4",
    "sup": "Avtonomka",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": 2.56,
    "hv": false,
    "price": {
-    "cash": 370,
+    "cash": 380,
     "cur": "$"
    }
   },
@@ -17021,7 +17009,7 @@
    "cat": "bat",
    "model": "Felicity FLA24280 25.6V 280Ah LiFePO4",
    "sup": "Avtonomka",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": 7.17,
    "hv": false,
    "price": {
