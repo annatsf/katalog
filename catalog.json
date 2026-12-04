@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -11143,7 +11143,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция OUPES PPS350. 350(max600)W/288Wh LiFePO4. MPPT 15–35V/240W. UPS. DC12V. 2×USB-A 18W. USB-C 140W/18W. 242×224×150mm. 4,15kg",
+   "model": "Зарядная станция OUPES PPS350L 350(max600)W/288Wh LiFePO4. MPPT 15–35V/240W. UPS. DC12V. 2×USB-A 18W. USB-C 140W/18W. 242×224×150mm. 4,15kg",
    "kw": 0.24,
    "kwh": 0.288,
    "volt": "48",
@@ -12215,7 +12215,7 @@
    "volt": "hv",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "soon",
    "price": {
     "cash": 2600,
     "cur": "у.е.",
@@ -12799,7 +12799,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 830,
+    "cash": 800,
     "cur": "$"
    }
   },
@@ -13911,7 +13911,7 @@
    "cat": "bat",
    "model": "Акумуляторна батарея SE-G5.1 Pro-B Deye (LiFePO4 51,2V 100Ah 5,12kWh)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": 5.12,
    "hv": false,
    "price": {
@@ -15644,8 +15644,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 2450,
-    "vat": 2400
+    "cash": 2435,
+    "vat": 2385
    }
   },
   {
@@ -15658,8 +15658,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1800,
-    "vat": 1750
+    "cash": 1750,
+    "vat": 1720
    }
   },
   {
@@ -15672,8 +15672,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 2730,
-    "vat": 2690
+    "cash": 2710,
+    "vat": 2660
    }
   },
   {
@@ -15686,7 +15686,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 2250,
+    "cash": 2230,
     "vat": 2200
    },
    "ds": "https://drive.google.com/file/d/1_2IJVisGWHWa-_OaFEXJv5Z1QKdz5iT_/view?usp=sharing"
@@ -15701,8 +15701,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 3200,
-    "vat": 3150
+    "cash": 3155,
+    "vat": 3105
    },
    "ds": "https://drive.google.com/file/d/1_2IJVisGWHWa-_OaFEXJv5Z1QKdz5iT_/view?usp=sharing"
   },
@@ -15716,7 +15716,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 2250,
+    "cash": 2230,
     "vat": 2200
    },
    "ds": "https://drive.google.com/file/d/1hGX6j6uoUI9QYryLCyi6PxDZD84B1s3i/view?usp=sharing"
@@ -15731,8 +15731,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 3200,
-    "vat": 3150
+    "cash": 3155,
+    "vat": 3105
    },
    "ds": "https://drive.google.com/file/d/1hGX6j6uoUI9QYryLCyi6PxDZD84B1s3i/view?usp=sharing"
   },
@@ -15746,7 +15746,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 2530,
+    "cash": 2520,
     "vat": 2480
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
@@ -15761,8 +15761,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 3500,
-    "vat": 3450
+    "cash": 3450,
+    "vat": 3400
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
   },
@@ -15776,8 +15776,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 3030,
-    "vat": 2980
+    "cash": 2950,
+    "vat": 2920
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
   },
@@ -15791,8 +15791,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 3950,
-    "vat": 3900
+    "cash": 3900,
+    "vat": 3850
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
   },
@@ -15821,8 +15821,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 820,
-    "vat": 953
+    "cash": 800,
+    "vat": 930
    }
   },
   {
@@ -15850,8 +15850,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1060,
-    "vat": 1247
+    "cash": 1050,
+    "vat": 1235
    }
   },
   {
@@ -15864,8 +15864,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1450,
-    "vat": 1706
+    "cash": 1430,
+    "vat": 1682
    },
    "ds": "https://drive.google.com/file/d/1_2IJVisGWHWa-_OaFEXJv5Z1QKdz5iT_/view?usp=sharing"
   },
@@ -15879,8 +15879,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1550,
-    "vat": 1824
+    "cash": 1520,
+    "vat": 1788
    },
    "ds": "https://drive.google.com/file/d/1_2IJVisGWHWa-_OaFEXJv5Z1QKdz5iT_/view?usp=sharing"
   },
@@ -15894,8 +15894,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1550,
-    "vat": 1824
+    "cash": 1520,
+    "vat": 1788
    }
   },
   {
@@ -15908,8 +15908,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1900,
-    "vat": 2235
+    "cash": 1850,
+    "vat": 2176
    }
   },
   {
@@ -15967,8 +15967,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 2300,
-    "vat": 2674
+    "cash": 2270,
+    "vat": 2640
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
   },
@@ -16121,7 +16121,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 750,
+    "cash": 755,
     "vat": 936
    }
   },
