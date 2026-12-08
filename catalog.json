@@ -12799,7 +12799,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 800,
+    "cash": 780,
     "cur": "$"
    }
   },
@@ -13867,7 +13867,7 @@
    "cat": "bat",
    "model": "Акумуляторна батарея BOS-B-Pack16-А3 Deye (High-Voltage LiFePO4 51,2V 314Ah 16.08kWh)",
    "sup": "Price H",
-   "avail": "yes",
+   "avail": "soon",
    "kwh": 16.08,
    "hv": true,
    "price": {
@@ -13892,10 +13892,10 @@
   },
   {
    "cat": "bat",
-   "model": "Deye accessory for BOS-B-Rack",
+   "model": "https://helius.ua/product/bos-b-pack16-a3-deye-high-voltage-lifepo4-512v-314ah-16-08kwh/",
    "sup": "Price H",
-   "avail": "soon",
-   "kwh": null,
+   "avail": "yes",
+   "kwh": 8,
    "hv": true,
    "price": {
     "cur": "$",
@@ -13957,7 +13957,7 @@
   },
   {
    "cat": "bat",
-   "model": "Акумуляторна батарея SE-F16Max Deye (LiFePO4 51,2V 314Ah 16 kWh heated) з підігрівом",
+   "model": "Акумуляторна батарея SE-F16Max-H Deye (LiFePO4 51,2V 314Ah 16 kWh heated) з підігрівом",
    "sup": "Price H",
    "avail": "soon",
    "kwh": 16,
@@ -14149,13 +14149,14 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-12K-SG05LP3-EU-SM2 Deye WiFi (12 kW, 3 фази, 2 MPPT, LV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 12,
    "ph": 3,
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1485
+    "cash": 1485,
+    "vat": 1720
    },
    "ds": "https://drive.google.com/file/d/1hGX6j6uoUI9QYryLCyi6PxDZD84B1s3i/view?usp=sharing"
   },
@@ -14742,15 +14743,15 @@
    "cat": "pan",
    "model": "Jinko 625W Jinko Bifacial 66HL4M-BDV bifacial",
    "sup": "Solarity",
-   "avail": "no",
+   "avail": "yes",
    "watt": 625,
    "dim": "2382×1134",
    "size": "large",
    "price": {
     "cashTiers": [
-     0.169,
-     0.166,
-     0.162
+     0.155,
+     0.153,
+     0.15
     ],
     "cur": "$/Вт"
    },
@@ -14823,7 +14824,7 @@
    "cat": "pan",
    "model": "LONGI LR8-66HGD 620 W Silver Frame Mono Bifacial",
    "sup": "Solarity",
-   "avail": "soon",
+   "avail": "yes",
    "watt": 620,
    "dim": "2382×1134",
    "size": "large",
@@ -15082,7 +15083,7 @@
    "volt": "48",
    "ph": 1,
    "sup": "Solarity",
-   "avail": "yes",
+   "avail": "no",
    "price": {
     "cash": 1223,
     "vat": 1315,
@@ -15355,7 +15356,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1634,
+    "cash": 1613,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1WJygXNdcUWrtCPcCqOQH5CmbOdM6nDnY/view?usp=sharing"
@@ -15383,7 +15384,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1634,
+    "cash": 1581,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1hGX6j6uoUI9QYryLCyi6PxDZD84B1s3i/view?usp=sharing"
@@ -15593,10 +15594,10 @@
    "volt": "48",
    "ph": null,
    "sup": "Solarity",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 898,
-    "vat": 1129,
+    "vat": 968,
     "cur": "$"
    }
   },
@@ -15609,7 +15610,7 @@
    "volt": "48",
    "ph": null,
    "sup": "Solarity",
-   "avail": "yes",
+   "avail": "soon",
    "price": {
     "cash": 1989,
     "vat": 2204,
@@ -15811,7 +15812,7 @@
    "cat": "inv",
    "model": "DEYE SUN-6K-SG06LP1",
    "sup": "RaTech",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 6,
    "ph": 1,
    "hv": false,
@@ -15847,7 +15848,7 @@
    "price": {
     "cur": "$",
     "cash": 1050,
-    "vat": 1235
+    "vat": 1221
    }
   },
   {
@@ -15876,7 +15877,7 @@
    "price": {
     "cur": "$",
     "cash": 1520,
-    "vat": 1788
+    "vat": 1768
    },
    "ds": "https://drive.google.com/file/d/1_2IJVisGWHWa-_OaFEXJv5Z1QKdz5iT_/view?usp=sharing"
   },
@@ -16125,7 +16126,7 @@
    "cat": "bat",
    "model": "DEYE SE-F5-PRO-C",
    "sup": "RaTech",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": null,
    "hv": false,
    "price": {
@@ -16159,7 +16160,7 @@
    "price": {
     "cur": "$",
     "cash": 1725,
-    "vat": 2030
+    "vat": 2006
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
   },
@@ -16578,8 +16579,8 @@
     ],
     "vatTiers": [
      null,
-     0.194,
-     0.194
+     0.192,
+     0.192
     ]
    }
   },
@@ -16600,8 +16601,8 @@
     ],
     "vatTiers": [
      null,
-     0.2,
-     0.2
+     0.198,
+     0.198
     ]
    }
   },
@@ -16639,8 +16640,8 @@
     ],
     "vatTiers": [
      null,
-     0.188,
-     0.188
+     0.186,
+     0.186
     ]
    }
   },
@@ -16661,8 +16662,8 @@
     ],
     "vatTiers": [
      null,
-     0.192,
-     0.192
+     0.186,
+     0.186
     ]
    }
   },
@@ -17062,18 +17063,6 @@
    "hv": false,
    "price": {
     "cash": 1290,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "bat",
-   "model": "Felicity FLA48206WG1-EU 51.2V 206Ah LiFePO4",
-   "sup": "Avtonomka",
-   "avail": "yes",
-   "kwh": 10.55,
-   "hv": false,
-   "price": {
-    "cash": 1250,
     "cur": "$"
    }
   },
