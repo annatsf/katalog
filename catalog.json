@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -4108,7 +4108,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 850,
+    "cash": 820,
     "cur": "у.е.",
     "vat": 1020
    }
@@ -9282,7 +9282,7 @@
    "cat": "bat",
    "model": "Аккумулятор FelicityESS LiFePO4 FLA48171-EU 51.2V 171Ah, BMS 120/150A@16S, 8.75kWh, до 15 parallel, CAN&RS485, IP21, 6000Cycles, 735*433*188mm, 68KG",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "kwh": 8.75,
    "hv": false,
    "price": {
@@ -12799,7 +12799,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 780,
+    "cash": 770,
     "cur": "$"
    }
   },
@@ -13055,7 +13055,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1750,
+    "cash": 1700,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
