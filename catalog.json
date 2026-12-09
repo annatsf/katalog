@@ -5399,7 +5399,7 @@
    "volt": "12",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 260,
     "cur": "у.е.",
@@ -11221,7 +11221,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "price": {
     "cash": 250,
     "cur": "у.е.",
@@ -13093,7 +13093,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1730,
+    "cash": 1700,
     "cur": "$"
    }
   },
@@ -13174,7 +13174,7 @@
   },
   {
    "cat": "pan",
-   "model": "Сонячна панель HANERSUN HiTouch 6N HN21RN-54HT 500W (Bifacial) (1961x1134x30mm)",
+   "model": "Сонячна панель HANERSUN HiTouch 6N HN21RN-54HT 500W (Двостороння) (1961x1134x30mm)",
    "sup": "Intersolar",
    "avail": "soon",
    "watt": 500,
@@ -13201,20 +13201,6 @@
   },
   {
    "cat": "pan",
-   "model": "Сонячна панель Longi LR8-66HGD-615M Bifacical (615Вт) (2382x1134x30mm)",
-   "sup": "Intersolar",
-   "avail": "soon",
-   "watt": 615,
-   "dim": "2382×1134",
-   "size": "large",
-   "price": {
-    "cash": 96,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1t3mzXUgqitV4OGZDXckhC9GI_q0E4O_Q/view?usp=sharing"
-  },
-  {
-   "cat": "pan",
    "model": "Сонячна панель JA Solar JAM66D50-650/GB 650 Wp, Bificial, n-type (650 Вт) (2382×1134× 30mm)",
    "sup": "Intersolar",
    "avail": "yes",
@@ -13225,6 +13211,20 @@
     "cash": 109,
     "cur": "$"
    }
+  },
+  {
+   "cat": "pan",
+   "model": "Сонячна панель Longi LR8-66HGD-615M Bifacical (615Вт) (2382x1134x30mm)",
+   "sup": "Intersolar",
+   "avail": "soon",
+   "watt": 615,
+   "dim": "2382×1134",
+   "size": "large",
+   "price": {
+    "cash": 93,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1t3mzXUgqitV4OGZDXckhC9GI_q0E4O_Q/view?usp=sharing"
   },
   {
    "cat": "pan",
@@ -13240,19 +13240,6 @@
    }
   },
   {
-   "cat": "pan",
-   "model": "Сонячна панель ReneSola RS9-720-730 NBG-E1 Двостороння (720 Вт)",
-   "sup": "Intersolar",
-   "avail": "soon",
-   "watt": 720,
-   "dim": null,
-   "size": "large",
-   "price": {
-    "cash": 99,
-    "cur": "$"
-   }
-  },
-  {
    "cat": "apt",
    "kind": "inv",
    "model": "Однофазний інвертор Dyness D5.0K-LS (5 кВт/48В)",
@@ -13263,7 +13250,7 @@
    "sup": "Intersolar",
    "avail": "yes",
    "price": {
-    "cash": 735,
+    "cash": 720,
     "cur": "$"
    }
   },
@@ -13289,7 +13276,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 830,
+    "cash": 810,
     "cur": "$"
    }
   },
@@ -13302,7 +13289,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1070,
+    "cash": 1040,
     "cur": "$"
    }
   },
@@ -13315,7 +13302,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1480,
+    "cash": 1450,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1_2IJVisGWHWa-_OaFEXJv5Z1QKdz5iT_/view?usp=sharing"
@@ -13329,7 +13316,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1480,
+    "cash": 1450,
     "cur": "$"
    }
   },
@@ -13342,23 +13329,9 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1540,
+    "cash": 1520,
     "cur": "$"
    }
-  },
-  {
-   "cat": "inv",
-   "model": "Однофазний інвертор Deye SUN 12-K-SG02LP1-EU AM3-P (12кВт/48В)",
-   "sup": "Intersolar",
-   "avail": "yes",
-   "kw": 12,
-   "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 1540,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1_2IJVisGWHWa-_OaFEXJv5Z1QKdz5iT_/view?usp=sharing"
   },
   {
    "cat": "inv",
@@ -13369,7 +13342,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1900,
+    "cash": 1870,
     "cur": "$"
    }
   },
@@ -13382,7 +13355,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1580,
+    "cash": 1490,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1WJygXNdcUWrtCPcCqOQH5CmbOdM6nDnY/view?usp=sharing"
@@ -13396,7 +13369,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1540,
+    "cash": 1500,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1hGX6j6uoUI9QYryLCyi6PxDZD84B1s3i/view?usp=sharing"
@@ -13410,7 +13383,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1820,
+    "cash": 1770,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
@@ -13424,7 +13397,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 2220,
+    "cash": 2200,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
@@ -13440,7 +13413,7 @@
    "sup": "Intersolar",
    "avail": "yes",
    "price": {
-    "cash": 750,
+    "cash": 730,
     "cur": "$"
    }
   },
@@ -13470,7 +13443,7 @@
    "sup": "Intersolar",
    "avail": "yes",
    "price": {
-    "cash": 720,
+    "cash": 710,
     "cur": "$"
    }
   },
@@ -13494,7 +13467,7 @@
    "kwh": 5.1,
    "hv": false,
    "price": {
-    "cash": 790,
+    "cash": 770,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13XgNTbMR14KwYPdPGNOn0R_AVzgw7Y-p/view?usp=sharing"
@@ -13507,7 +13480,7 @@
    "kwh": 10,
    "hv": false,
    "price": {
-    "cash": 1280,
+    "cash": 1260,
     "cur": "$"
    }
   },
@@ -13519,7 +13492,7 @@
    "kwh": 12,
    "hv": false,
    "price": {
-    "cash": 1530,
+    "cash": 1500,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
@@ -13544,7 +13517,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1770,
+    "cash": 1730,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
@@ -13557,7 +13530,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1780,
+    "cash": 1770,
     "cur": "$"
    }
   },
@@ -13569,7 +13542,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1750,
+    "cash": 1740,
     "cur": "$"
    }
   },
@@ -13797,7 +13770,7 @@
    "sup": "SunRise",
    "avail": "yes",
    "price": {
-    "cash": 1700,
+    "cash": 1650,
     "cur": "$"
    }
   },
@@ -13841,7 +13814,7 @@
   },
   {
    "cat": "bat",
-   "model": "Акумуляторна батарея GB-L-Pack5.76-H7 Deye (High-Voltage LiFePO4 51,2V 100Ah 5,76kWh)",
+   "model": "Акумуляторна батарея GB-L-Pack5.76-H7 Ultra Deye (High-Voltage LiFePO4 57,6V 100Ah 5,76kWh, heated)",
    "sup": "Price H",
    "avail": "yes",
    "kwh": 5.76,
@@ -13912,7 +13885,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 745
+    "cash": 745,
+    "vat": 880
    }
   },
   {
@@ -14026,8 +14000,8 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 1760,
-    "vat": 2120
+    "cash": 1650,
+    "vat": 1980
    }
   },
   {
@@ -14135,14 +14109,13 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-12K-SG06LP1-EU-BM3 Deye WiFi (12 kW, 1 фаза, 3 MPPT, LV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 12,
    "ph": 1,
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1405,
-    "vat": 1660
+    "cash": 1405
    }
   },
   {
@@ -14164,13 +14137,14 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-15K-SG05LP3-EU-SM2 Deye WiFi (15 kW, 3 фази, 2 MPPT, LV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 15,
    "ph": 3,
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1805
+    "cash": 1805,
+    "vat": 2130
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
   },
@@ -14185,20 +14159,6 @@
    "price": {
     "cur": "$",
     "cash": 1725
-   }
-  },
-  {
-   "cat": "inv",
-   "model": "Гібридний інвертор SUN-20K-SG01HP3-EU-AM2 Deye WiFi (20 kW, 3 фази, 2 MPPT, HV)",
-   "sup": "Price H",
-   "avail": "soon",
-   "kw": 20,
-   "ph": 3,
-   "hv": true,
-   "price": {
-    "cur": "$",
-    "cash": 1540,
-    "vat": 1810
    }
   },
   {
@@ -14234,14 +14194,13 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-50K-SG01HP3-EU-BM4 Deye WiFi (50 kW, 3 фази, 4 MPPT, HV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 50,
    "ph": 3,
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 3995,
-    "vat": 4720
+    "cash": 3995
    }
   },
   {
@@ -14579,7 +14538,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "vat": 39800
+    "vat": 38400
    }
   },
   {
@@ -14591,8 +14550,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 35000,
-    "vat": 41500
+    "cash": 33500,
+    "vat": 39700
    }
   },
   {
@@ -14604,7 +14563,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 41583
+    "cash": 40500,
+    "vat": 48600
    }
   },
   {
@@ -16796,6 +16756,19 @@
   },
   {
    "cat": "inv",
+   "model": "Felicity IVEM4024-II 24В 4 кВт",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": 4,
+   "ph": null,
+   "hv": false,
+   "price": {
+    "cash": 320,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
    "model": "Felicity IVEM6048-II 48В 6 кВт",
    "sup": "Avtonomka",
    "avail": "yes",
@@ -16952,11 +16925,7 @@
    "volt": "12",
    "ph": null,
    "sup": "Avtonomka",
-   "avail": "yes",
-   "price": {
-    "cash": 250,
-    "cur": "$"
-   }
+   "avail": "soon"
   },
   {
    "cat": "apt",
@@ -17034,23 +17003,11 @@
    "cat": "bat",
    "model": "Felicity FLA48100 51.2V 100Ah LiFePO4",
    "sup": "Avtonomka",
-   "avail": "yes",
+   "avail": "soon",
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 790,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "bat",
-   "model": "Felicity FLS48100SG2 51.2V 100Ah LiFePO4",
-   "sup": "Avtonomka",
-   "avail": "yes",
-   "kwh": 5.12,
-   "hv": false,
-   "price": {
-    "cash": 740,
+    "cash": 750,
     "cur": "$"
    }
   },
@@ -17122,7 +17079,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1685,
+    "cash": 1670,
     "cur": "$"
    }
   },
@@ -17134,7 +17091,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1700,
+    "cash": 1680,
     "cur": "$"
    }
   },
