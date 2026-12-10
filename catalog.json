@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -6863,7 +6863,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "price": {
     "cash": 820,
     "cur": "у.е.",
@@ -11033,7 +11033,7 @@
    "volt": "12",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "price": {
     "cash": 560,
     "cur": "у.е.",
@@ -11247,21 +11247,6 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция XO PSA-700W, 700(max1400)W/614.4Wh LiFePO4, MPPT VOC 11-28V/120W, DC12V, 2xAC 200-240V, 2xUSB-A 12W 1xUSB-C 100W, 8.5kg",
-   "kw": 0.7,
-   "kwh": 0.614,
-   "volt": "24",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "vat": 420,
-    "cur": "у.е."
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "st",
    "model": "Зарядная станция FOSSiBOT F800, 800(max1600)W/512Wh LiFePO4, MPPT VOC 11.5-50V/200W, DC12V, 1xAC 230V, 2xUSB-A 18W 1xUSB-C 100W 2xUSB-C 20W, 6.5kg",
    "kw": 0.2,
    "kwh": 0.512,
@@ -11295,7 +11280,7 @@
    "volt": "24",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "price": {
     "vat": 550,
     "cur": "у.е."
@@ -13872,7 +13857,6 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 520,
     "vat": 620
    }
   },
@@ -14194,13 +14178,14 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-50K-SG01HP3-EU-BM4 Deye WiFi (50 kW, 3 фази, 4 MPPT, HV)",
    "sup": "Price H",
-   "avail": "yes",
+   "avail": "soon",
    "kw": 50,
    "ph": 3,
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 3995
+    "cash": 3995,
+    "vat": 4720
    }
   },
   {
@@ -14213,8 +14198,8 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 5425,
-    "vat": 6400
+    "cash": 5210,
+    "vat": 6250
    }
   },
   {
@@ -14227,8 +14212,8 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 6360,
-    "vat": 7600
+    "cash": 6180,
+    "vat": 7415
    }
   },
   {
