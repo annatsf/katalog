@@ -2644,7 +2644,7 @@
   },
   {
    "cat": "inv",
-   "model": "Сетевой солнечный инвертор трехфазный (on-grid) Deye SUN-20K-G04, 20кВт, 2 МРРT(200-850V), WiFi, RS485/RS232, IP65, (362×577×215mm), 23 кг",
+   "model": "Сетевой солнечный инвертор трехфазный (on-grid) Deye SUN-20K-G05, 20кВт, 2 МРРT(200-850V), WiFi, RS485/RS232, IP65, (362×577×215mm), 23 кг",
    "sup": "YugTorg",
    "avail": "yes",
    "kw": 20,
@@ -4108,9 +4108,9 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 820,
+    "cash": 790,
     "cur": "у.е.",
-    "vat": 1020
+    "vat": 950
    }
   },
   {
@@ -4590,7 +4590,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 750,
+    "cash": 690,
     "cur": "у.е.",
     "vat": 950
    }
@@ -4606,7 +4606,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 750,
+    "cash": 690,
     "cur": "у.е.",
     "vat": 990
    }
@@ -4982,22 +4982,6 @@
   {
    "cat": "apt",
    "kind": "inv",
-   "model": "Автономный инвертор (off-grid) BAISON HPS-1.5-1200W. 1200W. 12V. ток заряда 0-20A. AC 170-280V. PWM (50A. 50V DC)",
-   "kw": 1.2,
-   "kwh": null,
-   "volt": "12",
-   "ph": 1,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 241,
-    "cur": "у.е.",
-    "vat": 241
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
    "model": "Автономный инвертор (off-grid) LEXRON-1200. 1200W. 12V. ток заряда 0-50A. AC 170-280V. MPPT (40A. 15-80V DC)",
    "kw": 1.2,
    "kwh": null,
@@ -5073,22 +5057,6 @@
     "cash": 800,
     "cur": "у.е.",
     "vat": 800
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Автономный инвертор (off-grid) ANERN SCI-ES-1500. 24V. 1500VA/1500W. ток заряда 80A. MPPT 30-150V. 285x240x91мм. 3.5кг",
-   "kw": 1.5,
-   "kwh": null,
-   "volt": "24",
-   "ph": 1,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 205,
-    "cur": "у.е.",
-    "vat": 205
    }
   },
   {
@@ -5830,7 +5798,7 @@
    "price": {
     "cash": 1680,
     "cur": "у.е.",
-    "vat": 1680
+    "vat": 1800
    }
   },
   {
@@ -6715,9 +6683,9 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 580,
+    "cash": 540,
     "cur": "у.е.",
-    "vat": 620
+    "vat": 580
    }
   },
   {
@@ -9130,7 +9098,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 770,
+    "cash": 740,
     "cur": "у.е.",
     "vat": 900
    }
@@ -9164,7 +9132,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 870,
+    "cash": 830,
     "cur": "у.е.",
     "vat": 950
    }
@@ -9219,9 +9187,9 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 780,
+    "cash": 750,
     "cur": "у.е.",
-    "vat": 950
+    "vat": 880
    }
   },
   {
@@ -9537,7 +9505,7 @@
   },
   {
    "cat": "bat",
-   "model": "Аккумулятор FelicityESS FLB48314TG1-H (Heating) 48v 314Ah, BMS 160A@16S, 16kW, до 16 parallel, CAN&RS485, IP65, 6000Cycles, 895*450*235mm, 121kg Акция от 10 шт. — 1750.00 $ от 20 шт. — 1740.00 $",
+   "model": "Аккумулятор FelicityESS FLB48314TG1-H (Heating) 48v 314Ah, BMS 160A@16S, 16kW, до 16 parallel, CAN&RS485, IP65, 6000Cycles, 895*450*235mm, 121kg Акция от 5 шт. — 1750.00 $ от 10 шт. — 1740.00 $",
    "sup": "YugTorg",
    "avail": "yes",
    "kwh": 16,
@@ -9550,13 +9518,13 @@
   },
   {
    "cat": "bat",
-   "model": "Аккумулятор FelicityESS LiFePO4 FLA48314-EU 51.2V 314Ah, BMS 160/300A@16S, 16kWh, до 15 parallel, CAN&RS485, IP21, 8000Cycles, 435*880*247mm, 121.5KG Акция от 5 шт. — 1720.00 $ от 10 шт. — 1710.00 $ от 20 шт. — 1700.00 $ от 40 шт. — 1680.00 $",
+   "model": "Аккумулятор FelicityESS LiFePO4 FLA48314-EU 51.2V 314Ah, BMS 160/300A@16S, 16kWh, до 15 parallel, CAN&RS485, IP21, 8000Cycles, 435*880*247mm, 121.5KG Акция от 5 шт. — 1670.00 $ от 10 шт. — 1660.00 $ от 20 шт. — 1650.00 $",
    "sup": "YugTorg",
    "avail": "yes",
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1730,
+    "cash": 1680,
     "cur": "у.е.",
     "vat": 1990
    }
@@ -9797,9 +9765,9 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 760,
+    "cash": 720,
     "cur": "у.е.",
-    "vat": 920
+    "vat": 870
    }
   },
   {
@@ -9810,9 +9778,9 @@
    "kwh": null,
    "hv": false,
    "price": {
-    "cash": 750,
+    "cash": 710,
     "cur": "у.е.",
-    "vat": 880
+    "vat": 860
    }
   },
   {
@@ -11196,9 +11164,9 @@
    "sup": "YugTorg",
    "avail": "soon",
    "price": {
-    "cash": 290,
+    "cash": 260,
     "cur": "у.е.",
-    "vat": 320
+    "vat": 290
    }
   },
   {
@@ -11441,9 +11409,9 @@
    "sup": "YugTorg",
    "avail": "soon",
    "price": {
-    "cash": 720,
+    "cash": 650,
     "cur": "у.е.",
-    "vat": 780
+    "vat": 730
    }
   },
   {
@@ -11722,7 +11690,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "soon",
    "price": {
     "cash": 800,
     "cur": "у.е.",
@@ -11756,9 +11724,9 @@
    "sup": "YugTorg",
    "avail": "soon",
    "price": {
-    "cash": 820,
+    "cash": 740,
     "cur": "у.е.",
-    "vat": 900
+    "vat": 830
    }
   },
   {
@@ -12018,9 +11986,9 @@
    "sup": "YugTorg",
    "avail": "soon",
    "price": {
-    "cash": 1490,
+    "cash": 1300,
     "cur": "у.е.",
-    "vat": 1600
+    "vat": 1440
    }
   },
   {
@@ -12951,6 +12919,18 @@
   },
   {
    "cat": "bat",
+   "model": "Акумулятор високовольтний Deye BOS-GM 5.1 (старая версия)",
+   "sup": "Sakoenergy",
+   "avail": "soon",
+   "kwh": null,
+   "hv": true,
+   "price": {
+    "cash": 770,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "bat",
    "model": "Акумулятор високовольтний Deye BOS-G Pro 5.1 kwt",
    "sup": "Sakoenergy",
    "avail": "soon",
@@ -13248,7 +13228,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 560,
+    "cash": 520,
     "cur": "$"
    }
   },
@@ -13587,15 +13567,28 @@
   },
   {
    "cat": "bat",
-   "model": "BMS Модуль Deye BOS HVB-750V/100A",
+   "model": "BMS Модуль Deye BOS-G-PDU-2 (для BOS-G-Pro 5,1)",
    "sup": "Intersolar",
    "avail": "yes",
    "kwh": null,
    "hv": true,
    "price": {
-    "cash": 680,
+    "cash": 830,
     "cur": "$"
    }
+  },
+  {
+   "cat": "bat",
+   "model": "Акумуляторна батарея модульна Deye BOS-G-Pack5,1 Pro 51,2V (100A)",
+   "sup": "Intersolar",
+   "avail": "yes",
+   "kwh": null,
+   "hv": true,
+   "price": {
+    "cash": 830,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1KBwYAD5N_fOxcBkx5w4ItK2lm46XXc5C/view?usp=sharing"
   },
   {
    "cat": "inv",
@@ -13877,12 +13870,13 @@
    "cat": "bat",
    "model": "Акумуляторна батарея SE-F5 Pro-С Deye (LiFePO4 51,2V 100Ah 5,12kWh)",
    "sup": "Price H",
-   "avail": "yes",
+   "avail": "soon",
    "kwh": 5.12,
    "hv": false,
    "price": {
     "cur": "$",
-    "vat": 880
+    "cash": 710,
+    "vat": 840
    },
    "ds": "https://drive.google.com/file/d/13XgNTbMR14KwYPdPGNOn0R_AVzgw7Y-p/view?usp=sharing"
   },
@@ -13895,7 +13889,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1470
+    "cash": 1415
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
   },
@@ -13908,7 +13902,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1710,
+    "cash": 1650,
     "vat": 2040
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
@@ -13922,7 +13916,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1880
+    "cash": 1790
    }
   },
   {
@@ -14010,7 +14004,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1710
+    "cash": 1650
    }
   },
   {
@@ -14022,7 +14016,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 2100
+    "cash": 1950
    }
   },
   {
@@ -14060,7 +14054,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 730
+    "cash": 710,
+    "vat": 845
    }
   },
   {
@@ -14073,7 +14068,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 990
+    "cash": 960
    }
   },
   {
@@ -14093,13 +14088,14 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-12K-SG06LP1-EU-BM3 Deye WiFi (12 kW, 1 фаза, 3 MPPT, LV)",
    "sup": "Price H",
-   "avail": "yes",
+   "avail": "soon",
    "kw": 12,
    "ph": 1,
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1405
+    "cash": 1405,
+    "vat": 1660
    }
   },
   {
@@ -14127,7 +14123,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1805,
+    "cash": 1775,
     "vat": 2130
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
@@ -14155,7 +14151,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 2205,
+    "cash": 2110,
     "vat": 2600
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
@@ -16675,9 +16671,9 @@
    "volt": "24",
    "ph": 1,
    "sup": "Avtonomka",
-   "avail": "yes",
+   "avail": "soon",
    "price": {
-    "cash": 280,
+    "cash": 210,
     "cur": "$"
    }
   },
@@ -16690,11 +16686,7 @@
    "volt": "24",
    "ph": 1,
    "sup": "Avtonomka",
-   "avail": "yes",
-   "price": {
-    "cash": 290,
-    "cur": "$"
-   }
+   "avail": "soon"
   },
   {
    "cat": "apt",
@@ -16735,7 +16727,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 550,
+    "cash": 520,
     "cur": "$"
    }
   },
@@ -16882,7 +16874,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 1220,
+    "cash": 1250,
     "cur": "$"
    }
   },
@@ -16897,7 +16889,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 1590,
+    "cash": 1610,
     "cur": "$"
    }
   },
@@ -17078,7 +17070,7 @@
    "kwh": 14.34,
    "hv": false,
    "price": {
-    "cash": 1600,
+    "cash": 1650,
     "cur": "$"
    }
   },
@@ -17090,7 +17082,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1670,
+    "cash": 1650,
     "cur": "$"
    }
   },
