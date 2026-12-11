@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -4475,7 +4475,7 @@
    "cat": "bat",
    "model": "Акумуляторная батарея High-Voltage DEYE BOS-B-Pack16-A3 LiFePO4 HV, 51.2V 314Ah, 16.08KW/h, BMS180A, 6000 cycles, IP20, 795x526x274mm, 132kg",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "kwh": 16.08,
    "hv": true,
    "price": {
@@ -4702,9 +4702,9 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 1859,
+    "cash": 1903,
     "cur": "у.е.",
-    "vat": 2178
+    "vat": 2200
    }
   },
   {
@@ -6525,7 +6525,7 @@
    "volt": "12",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "price": {
     "vat": 680,
     "cur": "у.е."
@@ -7010,7 +7010,7 @@
    "price": {
     "cash": 238,
     "cur": "у.е.",
-    "vat": 290
+    "vat": 340
    }
   },
   {
@@ -9091,7 +9091,7 @@
    "volt": "24",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "soon",
    "price": {
     "cash": 960,
     "cur": "у.е.",
@@ -9265,7 +9265,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon"
+   "avail": "no"
   },
   {
    "cat": "apt",
@@ -9329,7 +9329,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "soon",
    "price": {
     "cash": 1650,
     "cur": "у.е.",
@@ -9369,7 +9369,7 @@
    "cat": "bat",
    "model": "Аккумулятор FelicityESS LiFePO4 FLA48206WG1-EU 51.2V 206Ah, BMS 160/300A@16S, 10.5kWh, до 15 parallel, CAN&RS485, IP21, 6000Cycles, 787*450*249mm",
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "kwh": 10.5,
    "hv": false,
    "price": {
@@ -10177,7 +10177,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 1170,
+    "cash": 1080,
     "cur": "у.е.",
     "vat": 1350
    }
@@ -10712,7 +10712,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция AFERIY AF-P310, 3600W/3840Wh LiFePO4, MPPT VOC 12-160V/2000W, DC12V, 3xAC 220-240V, 2xUSB-A 18W 3xUSB-C 20W/1x100W, 40kg",
+   "model": "Зарядная станция AFERIY AF-P310, 3600W/3840Wh LiFePO4, MPPT VOC 12-160V/2000W, DC12V, 3xAC 220-240V, 2xUSB-A 18W 3xUSB-C 20W/1x100W, 40kg Акция от 5 шт. — 1530.00 $ от 10 шт. — 1510.00 $",
    "kw": 3.6,
    "kwh": 3.84,
    "volt": "hv",
@@ -11108,7 +11108,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 140,
+    "cash": 135,
     "cur": "у.е.",
     "vat": 140
    }
@@ -11124,9 +11124,9 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 260,
+    "cash": 230,
     "cur": "у.е.",
-    "vat": 280
+    "vat": 255
    }
   },
   {
@@ -11361,7 +11361,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 600,
+    "cash": 590,
     "cur": "у.е.",
     "vat": 680
    }
@@ -11391,7 +11391,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "price": {
     "cash": 710,
     "cur": "у.е.",
@@ -11449,7 +11449,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция ALLPOWERS P1800, 1800(max3600)W/1024Wh LiFePO4, MPPT VOC 11-60V/650W, 4×AC230V, 2*USB-18W, 2*USB-C-140W, 13kg",
+   "model": "Зарядная станция ALLPOWERS P1800, 1800(max3600)W/1024Wh LiFePO4, MPPT VOC 11-60V/650W, 4×AC230V, 2*USB-18W, 2*USB-C-140W, 13kg Акция от 5 шт. — 565.00 $ от 10 шт. — 555.00 $ от 30 шт. — 545.00 $",
    "kw": 0.65,
    "kwh": 1.024,
    "volt": "48",
@@ -11513,7 +11513,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядна станція CTOLITY AP2000, 2400(max2600)W/2048Wh LiFePO4, MPPT VOC 12-48V/600W, DC12V, Car port-12V-18A, 4×AC220V, 4*USB-A, USB-C-100W, USB-C-22,5W, 23kg",
+   "model": "Зарядна станція CTOLITY AP2000, 2400(max2600)W/2048Wh LiFePO4, MPPT VOC 12-48V/600W, DC12V, Car port-12V-18A, 4×AC220V, 4*USB-A, USB-C-100W, USB-C-22,5W, 23kg Акция от 5 шт. — 790.00 $ от 10 шт. — 780.00 $ от 20 шт. — 770.00 $",
    "kw": 0.6,
    "kwh": 2.048,
    "volt": "48",
@@ -11529,7 +11529,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция CTOLITY XP2000, 2400(max3600)W/2048Wh LiFePO4, MPPT 12-60V/800W, DC12V/24V, Car port, AC220-240V, 4×USB-A-18W, USB-C-24W, USB-C-100W, 458×275×315mm, 23kg",
+   "model": "Зарядная станция CTOLITY XP2000, 2400(max3600)W/2048Wh LiFePO4, MPPT 12-60V/800W, DC12V/24V, Car port, AC220-240V, 4×USB-A-18W, USB-C-24W, USB-C-100W, 458×275×315mm, 23kg Акция от 5 шт. — 790.00 $ от 10 шт. — 780.00 $ от 20 шт. — 770.00 $",
    "kw": 0.8,
    "kwh": 2.048,
    "volt": "48",
@@ -11617,7 +11617,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 1090,
+    "cash": 1010,
     "cur": "у.е.",
     "vat": 1310
    }
@@ -11673,7 +11673,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция ALLWEI SGR-PPS2400-2PRO, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 12-60V/500W, 3xAC 230V, 2xUSB-A 18W 1xUSB-C 100W/1x27W, 23.5kg",
+   "model": "Зарядная станция ALLWEI SGR-PPS2400-2PRO, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 12-60V/500W, 3xAC 230V, 2xUSB-A 18W 1xUSB-C 100W/1x27W, 23.5kg Акция от 5 шт. — 790.00 $ от 10 шт. — 780.00 $",
    "kw": 0.5,
    "kwh": 2.048,
    "volt": "48",
@@ -11681,7 +11681,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 850,
+    "cash": 800,
     "cur": "у.е.",
     "vat": 880
    }
@@ -11700,7 +11700,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция FOSSiBOT F2400, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 11,5-50V/500W, DC12V, 2×AC230V, 2*USB-18W, 3*USB-C-20W/1*100W, 22kg Акция от 5 шт. — 820.00 $ от 10 шт. — 810.00 $ от 50 шт. — 800.00 $",
+   "model": "Зарядная станция FOSSiBOT F2400, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 11,5-50V/500W, DC12V, 2×AC230V, 2*USB-18W, 3*USB-C-20W/1*100W, 22kg Акция от 5 шт. — 790.00 $ от 10 шт. — 780.00 $ от 50 шт. — 770.00 $",
    "kw": 2.4,
    "kwh": 2.048,
    "volt": "48",
@@ -11708,7 +11708,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 830,
+    "cash": 800,
     "cur": "у.е.",
     "vat": 850
    }
@@ -11716,7 +11716,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция FOSSiBOT F2400, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 11,5-50V/500W, DC12V, 2×AC230V, 2*USB-18W, 3*USB-C-20W/1*100W, 22kg Акция от 5 шт. — 820.00 $ от 10 шт. — 810.00 $ от 50 шт. — 800.00 $ от 100 шт. — 790.00 $",
+   "model": "Зарядная станция FOSSiBOT F2400, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 11,5-50V/500W, DC12V, 2×AC230V, 2*USB-18W, 3*USB-C-20W/1*100W, 22kg Акция от 5 шт. — 790.00 $ от 10 шт. — 780.00 $ от 50 шт. — 770.00 $ от 100 шт. — 760.00 $",
    "kw": 2.4,
    "kwh": 2.048,
    "volt": "48",
@@ -11724,7 +11724,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 830,
+    "cash": 800,
     "cur": "у.е.",
     "vat": 850
    }
@@ -11834,7 +11834,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция FOSSiBOT F3000, 3000(max6000)W/2048Wh LiFePO4, MPPT VOC 12-60V/1200W, 3×AC230V, 2*USB-18W, USB-C-30W, USB-C-100W, 19,2kg",
+   "model": "Зарядная станция FOSSiBOT F3000, 3000(max6000)W/2048Wh LiFePO4, MPPT VOC 12-60V/1200W, 3×AC230V, 2*USB-18W, USB-C-30W, USB-C-100W, 19,2kg Акция от 5 шт. — 790.00 $ от 10 шт. — 780.00 $ от 50 шт. — 770.00 $",
    "kw": 1.2,
    "kwh": 2.048,
    "volt": "48",
@@ -11844,7 +11844,7 @@
    "price": {
     "cash": 800,
     "cur": "у.е.",
-    "vat": 880
+    "vat": 840
    }
   },
   {
@@ -11890,7 +11890,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 1350,
+    "cash": 1250,
     "cur": "у.е.",
     "vat": 1750
    }
@@ -11938,9 +11938,9 @@
    "sup": "YugTorg",
    "avail": "soon",
    "price": {
-    "cash": 1550,
+    "cash": 1480,
     "cur": "у.е.",
-    "vat": 1700
+    "vat": 1640
    }
   },
   {
@@ -12797,7 +12797,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1040,
+    "cash": 1030,
     "cur": "$"
    }
   },
@@ -12832,7 +12832,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1880,
+    "cash": 1850,
     "cur": "$"
    }
   },
@@ -13015,7 +13015,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 770,
+    "cash": 760,
     "cur": "$"
    }
   },
@@ -13027,7 +13027,7 @@
    "kwh": 12,
    "hv": false,
    "price": {
-    "cash": 1500,
+    "cash": 1480,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
@@ -13053,7 +13053,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1900,
+    "cash": 1880,
     "cur": "$"
    }
   },
@@ -13065,7 +13065,7 @@
    "kwh": 5,
    "hv": false,
    "price": {
-    "cash": 770,
+    "cash": 760,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13XgNTbMR14KwYPdPGNOn0R_AVzgw7Y-p/view?usp=sharing"
@@ -16728,6 +16728,19 @@
   },
   {
    "cat": "inv",
+   "model": "Deye SUN-6.6K-OG03LP1-EU-AM2 (OFF-GRID) 6.6 кВт 48 В 1 фаза",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": 6,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 550,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
    "model": "Deye SUN-8K-SG06LP1-EU-BM3 8 кВт 48 В 1 фаза WiFi",
    "sup": "Avtonomka",
    "avail": "yes",
@@ -16814,6 +16827,19 @@
    "hv": false,
    "price": {
     "cash": 700,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Felicity IVGM20KLP3G1 20 кВт 48 В 3 фази",
+   "sup": "Avtonomka",
+   "avail": "soon",
+   "kw": 20,
+   "ph": 3,
+   "hv": true,
+   "price": {
+    "cash": 2100,
     "cur": "$"
    }
   },
