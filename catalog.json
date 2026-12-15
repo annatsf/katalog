@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -6363,22 +6363,6 @@
    }
   },
   {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея V-TAC LiFePO4 51,2V 100Аh 5.12kWh,(100/100A)585x565x275mm, 50,67kg",
-   "kw": null,
-   "kwh": 5.12,
-   "volt": "48",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 850,
-    "cur": "у.е.",
-    "vat": 950
-   }
-  },
-  {
    "cat": "bat",
    "model": "Комплект переходных силовых кабелей для подключения BMS BOS-G HVB750V/100A-EU к аккумуляторам DEYE BOS-G PRO LiFePO4 HV",
    "sup": "YugTorg",
@@ -6705,21 +6689,6 @@
    }
   },
   {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея ORBUS LiFePO4 12,8V 100Ah,(100/100A) 360x140x250 mm, 12kg",
-   "kw": null,
-   "kwh": 1.28,
-   "volt": "12",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "vat": 330,
-    "cur": "у.е."
-   }
-  },
-  {
    "cat": "bat",
    "model": "Силовой кабель Deye ENCable5.0, 1000V/4AWG, 5m. Black под АКБ BOS-G",
    "sup": "YugTorg",
@@ -7022,7 +6991,7 @@
    "volt": "24",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "price": {
     "cash": 280,
     "cur": "у.е.",
@@ -7043,22 +7012,6 @@
     "cash": 450,
     "cur": "у.е.",
     "vat": 470
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея LiitoKala LiFePO4 DC-12,0V 100Ah (228*136*220mm), 10.5kg",
-   "kw": null,
-   "kwh": 1.2,
-   "volt": "12",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 216,
-    "cur": "у.е.",
-    "vat": 216
    }
   },
   {
@@ -7119,22 +7072,6 @@
    "ph": null,
    "sup": "YugTorg",
    "avail": "no"
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея LiitoKala LiFePO4 12,0V 100Ah BMS(20/100A) (260*170*215mm), 9.5kg",
-   "kw": null,
-   "kwh": 1.2,
-   "volt": "12",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 225,
-    "cur": "у.е.",
-    "vat": 225
-   }
   },
   {
    "cat": "apt",
@@ -7283,22 +7220,6 @@
   {
    "cat": "apt",
    "kind": "bat",
-   "model": "Аккумуляторная батарея LiitoKala LiFePO4 12,8V 150Ah BMS(20(100)/200A) c LCD дисплеем (340*180*226mm), 11.5kg",
-   "kw": null,
-   "kwh": 1.92,
-   "volt": "12",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 530,
-    "cur": "у.е.",
-    "vat": 530
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
    "model": "Аккумуляторная батарея Vipow LiFePO4 25,6V 50Ah со встроенной ВМS платой 40A (330*175*220), 10,3kg",
    "kw": null,
    "kwh": 1.28,
@@ -7342,22 +7263,6 @@
     "cash": 400,
     "cur": "у.е.",
     "vat": 400
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея LiitoKala LiFePO4 DC-12,0V 200Ah (355*245*180mm), 17kg",
-   "kw": null,
-   "kwh": 2.4,
-   "volt": "12",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 570,
-    "cur": "у.е.",
-    "vat": 570
    }
   },
   {
@@ -7451,22 +7356,6 @@
   {
    "cat": "apt",
    "kind": "bat",
-   "model": "Аккумуляторная батарея LiitoKala LiFePO4 12,8V 200Ah BMS(20(100)/200A) c LCD дисплеем (355*180*245mm), 16kg",
-   "kw": null,
-   "kwh": 2.56,
-   "volt": "12",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 440,
-    "cur": "у.е.",
-    "vat": 440
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
    "model": "Аккумуляторная батарея Vipow LiFePO4 51,2V 200Ah со встроенной ВМS платой 100A (520*400*300), 77kg",
    "kw": null,
    "kwh": 10.24,
@@ -7515,22 +7404,6 @@
   {
    "cat": "apt",
    "kind": "bat",
-   "model": "Аккумуляторная батарея LiitoKala LiFePO4 12,8V 300Ah BMS(20(100)/200A) c LCD дисплеем (355*245*180mm), 24kg",
-   "kw": null,
-   "kwh": 3.84,
-   "volt": "12",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 699,
-    "cur": "у.е.",
-    "vat": 699
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
    "model": "Аккумуляторная батарея YEAGULCH LiFePO4 12,8V 314Ah 4019Wh, BMS-200A, ( (350 × 193× 250) , M8, 26kg Q1",
    "kw": null,
    "kwh": 4.019,
@@ -7545,22 +7418,6 @@
    }
   },
   {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея LiitoKala LiFePO4 12,8V 400Ah BMS(20(100)/200A) c LCD дисплеем (520*265*220mm), 35.6kg",
-   "kw": null,
-   "kwh": 5.12,
-   "volt": "12",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 880,
-    "cur": "у.е.",
-    "vat": 880
-   }
-  },
-  {
    "cat": "bat",
    "model": "Аккумулятор FelicityESS LiFePO4 FLM500-125/261 832V 314Ah, BMS@260S, 261.2kWh, до 20 parallel On-grid / 6 Off-grid, Ethernet&RS485, IP55, 8000Cycles",
    "sup": "YugTorg",
@@ -7569,90 +7426,10 @@
    "hv": false
   },
   {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея LiitoKala LiFePO4 24V(29,2V) 50Ah BMS(10(50)/100A) с LCD дисплеем (260*170*215mm), 10kg",
-   "kw": null,
-   "kwh": 1.2,
-   "volt": "24",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 290,
-    "cur": "у.е.",
-    "vat": 290
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея LiitoKala LiFePO4 24V(29,2V) 80Ah BMS(10(50)/100A) с LCD дисплеем (340*180*226mm), 11.5kg",
-   "kw": null,
-   "kwh": 1.92,
-   "volt": "24",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 450,
-    "cur": "у.е.",
-    "vat": 450
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея LiitoKala LiFePO4 24V(29,2V) 100Ah BMS(20(100)/100A) с LCD дисплеем (355*245*180mm), 16kg",
-   "kw": null,
-   "kwh": 2.4,
-   "volt": "24",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 660,
-    "cur": "у.е.",
-    "vat": 660
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея LiitoKala LiFePO4 24V(29,2V) 200Ah BMS(20(100)/200A) с LCD дисплеем (520*265*220mm), 35.6kg",
-   "kw": null,
-   "kwh": 4.8,
-   "volt": "24",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 1020,
-    "cur": "у.е.",
-    "vat": 1020
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея LiitoKala LiFePO4 48V(58,4V) 40Ah BMS(10(20)/40A) с LCD дисплеем (295*203*225mm), 13kg",
-   "kw": null,
-   "kwh": 1.92,
-   "volt": "48",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 360,
-    "cur": "у.е.",
-    "vat": 360
-   }
-  },
-  {
    "cat": "bat",
    "model": "Аккумулятор FelicityESS LiFePO4 FLA12100-EU 12.8V 1.28kWh. BMS 100А",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "soon",
    "kwh": 1.28,
    "hv": false,
    "price": {
@@ -7789,17 +7566,6 @@
     "vat": 280,
     "cur": "у.е."
    }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея LiFePO4 ORBUS 12.8V 100Ah, 1280Wh, BMS 100A, 307x169x208 мм, 10,5 кг",
-   "kw": null,
-   "kwh": 1.28,
-   "volt": "12",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no"
   },
   {
    "cat": "apt",
@@ -8064,7 +7830,7 @@
    "volt": "12",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "soon",
    "price": {
     "cash": 260,
     "cur": "у.е.",
@@ -8139,7 +7905,7 @@
    "cat": "bat",
    "model": "Аккумулятор FelicityESS LiFePO4 FLA12171-EU 12.8V 171Ah, BMS 120/200A@4S, 2.2kWh, до 16 parallel, CAN&RS485, IP21, 6000Cycles, 328*248*199mm, 15KG",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "soon",
    "kwh": 2.2,
    "hv": false,
    "price": {
@@ -8189,17 +7955,6 @@
    "cat": "apt",
    "kind": "bat",
    "model": "Аккумуляторная батарея LiFePO4 Li-TIME 12.8V 200Ah, 2560Wh, BMS 200A, PLUS, до 6000 циклов, 534x209x216mm, 21kg",
-   "kw": null,
-   "kwh": 2.56,
-   "volt": "12",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no"
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея LiFePO4 ORBUS 12.8V 200Ah, 2560Wh, BMS 200A, 522x240x218 мм, 22 кг",
    "kw": null,
    "kwh": 2.56,
    "volt": "12",
@@ -8622,17 +8377,6 @@
   {
    "cat": "apt",
    "kind": "bat",
-   "model": "Аккумуляторная батарея LiFePO4 ORBUS 25.6V 100Ah, 2560Wh, BMS 100A, 522x238x288 мм, 22 кг",
-   "kw": null,
-   "kwh": 2.56,
-   "volt": "24",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no"
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
    "model": "Аккумуляторная батарея LiFePO4 Power Queen 25.6V 100Ah BT, 2560Wh, BMS 100A, BASIC-BT, ≥4000 циклов, 532*207*215mm, 21kg",
    "kw": null,
    "kwh": 2.56,
@@ -8890,17 +8634,6 @@
     "cur": "у.е.",
     "vat": 950
    }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея LiFePO4 ORBUS 25.6V 200Ah, 5120Wh, BMS 200A, 522x269x220 мм, 38 кг",
-   "kw": null,
-   "kwh": 5.12,
-   "volt": "24",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no"
   },
   {
    "cat": "apt",
@@ -9726,38 +9459,6 @@
    }
   },
   {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея V-TAC VT-16076B LiFePO4 51.2V 314Ah, 16,07kWh, BMS 140A, CAN/485, 7000Cycles, 16-Parallel, Bluetooth, IP20, 510*242*862mm, 143kg",
-   "kw": null,
-   "kwh": 16.07,
-   "volt": "48",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 1900,
-    "cur": "у.е.",
-    "vat": 2100
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея V-TAC VT-16076W LiFePO4 51.2V 314Ah, 16,07kWh, BMS 140A, CAN/485, 7000Cycles, 16-Parallel, Bluetooth, IP20, 510*242*862mm, 143",
-   "kw": null,
-   "kwh": 16.07,
-   "volt": "48",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 1900,
-    "cur": "у.е.",
-    "vat": 2100
-   }
-  },
-  {
    "cat": "bat",
    "model": "Блок управления со встроенным АКБ FelicityESS LiFePO4 FLS48100SCG2 51,2V 100Ah, BMS50-400A@16S, 5,12kWh, до 8 parallel, CAN&RS485, IP21, 6000Cycles, ip20, 600x450x180mm, 46kg",
    "sup": "YugTorg",
@@ -10351,9 +10052,9 @@
    "volt": null,
    "ph": null,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "price": {
-    "cash": 69900,
+    "cash": 75000,
     "cur": null
    }
   },
@@ -11359,7 +11060,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "price": {
     "cash": 710,
     "cur": "у.е.",
@@ -11631,7 +11332,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "price": {
     "cash": 1430,
     "cur": "у.е.",
@@ -11668,29 +11369,13 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция FOSSiBOT F2400, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 11,5-50V/500W, DC12V, 2×AC230V, 2*USB-18W, 3*USB-C-20W/1*100W, 22kg Акция от 5 шт. — 790.00 $ от 10 шт. — 780.00 $ от 50 шт. — 770.00 $",
+   "model": "Зарядная станция FOSSiBOT F2400, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 11,5-50V/500W, DC12V, 2×AC230V, 2*USB-18W, 3*USB-C-20W/1*100W, 22kg Акция от 5 шт. — 770.00 $ от 10 шт. — 760.00 $ от 50 шт. — 750.00 $",
    "kw": 2.4,
    "kwh": 2.048,
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
    "avail": "yes",
-   "price": {
-    "cash": 800,
-    "cur": "у.е.",
-    "vat": 850
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "st",
-   "model": "Зарядная станция FOSSiBOT F2400, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 11,5-50V/500W, DC12V, 2×AC230V, 2*USB-18W, 3*USB-C-20W/1*100W, 22kg Акция от 5 шт. — 790.00 $ от 10 шт. — 780.00 $ от 50 шт. — 770.00 $ от 100 шт. — 760.00 $",
-   "kw": 2.4,
-   "kwh": 2.048,
-   "volt": "48",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "soon",
    "price": {
     "cash": 800,
     "cur": "у.е.",
@@ -11802,7 +11487,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция FOSSiBOT F3000, 3000(max6000)W/2048Wh LiFePO4, MPPT VOC 12-60V/1200W, 3×AC230V, 2*USB-18W, USB-C-30W, USB-C-100W, 19,2kg Акция от 5 шт. — 790.00 $ от 10 шт. — 780.00 $ от 50 шт. — 770.00 $",
+   "model": "Зарядная станция FOSSiBOT F3000, 3000(max6000)W/2048Wh LiFePO4, MPPT VOC 12-60V/1200W, 3×AC230V, 2*USB-18W, USB-C-30W, USB-C-100W, 19,2kg Акция от 5 шт. — 780.00 $ от 10 шт. — 770.00 $ от 50 шт. — 760.00 $",
    "kw": 1.2,
    "kwh": 2.048,
    "volt": "48",
@@ -12043,7 +11728,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 930,
     "cur": "у.е.",
@@ -12423,20 +12108,6 @@
   },
   {
    "cat": "pan",
-   "model": "Longi Hi-Mo LR7-72HGD 620w (двухсторонние)",
-   "sup": "Sakoenergy",
-   "avail": "soon",
-   "watt": 620,
-   "dim": null,
-   "size": "large",
-   "price": {
-    "cash": 100,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1PI4CaYR9etcRvuPLpd5S4DW6LYsfyR57/view?usp=sharing"
-  },
-  {
-   "cat": "pan",
    "model": "Longi Hi-MO X10 LR7-72HVD 645W (двухсторонние)",
    "sup": "Sakoenergy",
    "avail": "yes",
@@ -12507,6 +12178,21 @@
   {
    "cat": "apt",
    "kind": "ess",
+   "model": "Marstek venus e Mini (2kwt)",
+   "kw": 2.5,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": 1,
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "price": {
+    "cash": 650,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
    "model": "Marstek venus e 3.0 (5kwt)",
    "kw": 2.5,
    "kwh": 5.12,
@@ -12515,7 +12201,7 @@
    "sup": "Sakoenergy",
    "avail": "yes",
    "price": {
-    "cash": 1150,
+    "cash": 1100,
     "cur": "$"
    }
   },
@@ -12545,7 +12231,7 @@
    "sup": "Sakoenergy",
    "avail": "yes",
    "price": {
-    "cash": 630,
+    "cash": 560,
     "cur": "$"
    }
   },
@@ -12560,7 +12246,7 @@
    "sup": "Sakoenergy",
    "avail": "yes",
    "price": {
-    "cash": 860,
+    "cash": 800,
     "cur": "$"
    }
   },
@@ -12575,7 +12261,7 @@
    "sup": "Sakoenergy",
    "avail": "yes",
    "price": {
-    "cash": 1030,
+    "cash": 900,
     "cur": "$"
    }
   },
@@ -12590,7 +12276,7 @@
    "sup": "Sakoenergy",
    "avail": "yes",
    "price": {
-    "cash": 1680,
+    "cash": 1500,
     "cur": "$"
    }
   },
@@ -12738,7 +12424,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 820,
+    "cash": 800,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1YHCxJQRYnJ22ErJt5DtO5X7xYQk78zOs/view?usp=sharing"
@@ -12752,7 +12438,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 770,
+    "cash": 750,
     "cur": "$"
    }
   },
@@ -12765,7 +12451,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1030,
+    "cash": 1020,
     "cur": "$"
    }
   },
@@ -12787,7 +12473,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1520,
+    "cash": 1480,
     "cur": "$"
    }
   },
@@ -12827,7 +12513,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1620,
+    "cash": 1480,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1hGX6j6uoUI9QYryLCyi6PxDZD84B1s3i/view?usp=sharing"
@@ -12841,7 +12527,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1820,
+    "cash": 1800,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
@@ -12855,7 +12541,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 2220,
+    "cash": 2200,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
@@ -12995,7 +12681,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 760,
+    "cash": 750,
     "cur": "$"
    }
   },
@@ -13033,7 +12719,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1880,
+    "cash": 1860,
     "cur": "$"
    }
   },
@@ -13214,7 +12900,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 800,
+    "cash": 790,
     "cur": "$"
    }
   },
@@ -13227,7 +12913,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1040,
+    "cash": 1020,
     "cur": "$"
    }
   },
@@ -13240,7 +12926,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1450,
+    "cash": 1420,
     "cur": "$"
    }
   },
@@ -13253,7 +12939,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1450,
+    "cash": 1420,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1_2IJVisGWHWa-_OaFEXJv5Z1QKdz5iT_/view?usp=sharing"
@@ -13267,9 +12953,23 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1520,
+    "cash": 1490,
     "cur": "$"
    }
+  },
+  {
+   "cat": "inv",
+   "model": "Однофазний інвертор Deye SUN 12-K-SG02LP1-EU AM3-P (12кВт/48В)",
+   "sup": "Intersolar",
+   "avail": "yes",
+   "kw": 12,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 1490,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1_2IJVisGWHWa-_OaFEXJv5Z1QKdz5iT_/view?usp=sharing"
   },
   {
    "cat": "inv",
@@ -13405,7 +13105,7 @@
    "kwh": 5.1,
    "hv": false,
    "price": {
-    "cash": 770,
+    "cash": 760,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13XgNTbMR14KwYPdPGNOn0R_AVzgw7Y-p/view?usp=sharing"
@@ -13455,7 +13155,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1730,
+    "cash": 1690,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
@@ -14014,7 +13714,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 645
+    "cash": 540
    }
   },
   {
@@ -14048,7 +13748,7 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-10K-SG06LP1-EU-BM3 Deye WiFi (10 kW, 1 фаза, 3 MPPT, LV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 10,
    "ph": 1,
    "hv": false,
@@ -14105,7 +13805,7 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-16K-SG01LP1-EU Deye WiFi (16 kW, 1 фаза, 3 MPPT, LV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 16,
    "ph": 1,
    "hv": false,
@@ -14139,7 +13839,7 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 2280,
+    "cash": 2195,
     "vat": 2440
    }
   },
@@ -14147,7 +13847,7 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-50K-SG01HP3-EU-BM4 Deye WiFi (50 kW, 3 фази, 4 MPPT, HV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 50,
    "ph": 3,
    "hv": true,
@@ -15535,7 +15235,7 @@
    "cat": "inv",
    "model": "Інвертор SUN-6K-SG06LP1 + Акумулятор Deye SE 5.1 PRO-В",
    "sup": "RaTech",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 6,
    "ph": 1,
    "hv": false,
@@ -15549,7 +15249,7 @@
    "cat": "inv",
    "model": "Інвертор SUN-6K-SG06LP1 + Акумулятор Deye SE F16",
    "sup": "RaTech",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 6,
    "ph": 1,
    "hv": false,
@@ -16638,6 +16338,17 @@
   {
    "cat": "apt",
    "kind": "inv",
+   "model": "MUST PV18-2012 ECO 2 кВт 12 В",
+   "kw": 2,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "sup": "Avtonomka",
+   "avail": "soon"
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
    "model": "Must PV18-3224VPM II 24V 3.2kW",
    "kw": 3.2,
    "kwh": null,
@@ -16932,6 +16643,17 @@
   {
    "cat": "apt",
    "kind": "bat",
+   "model": "Must LP16-24300, 25.6V 300Ah, 68 кг, LiFePO4",
+   "kw": null,
+   "kwh": 7.68,
+   "volt": "24",
+   "ph": null,
+   "sup": "Avtonomka",
+   "avail": "soon"
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
    "model": "MUST LP16-48100 48V 100Ah, 44 кг, LiFePO4, тільки в комплекті з інвертором",
    "kw": null,
    "kwh": 4.8,
@@ -17070,6 +16792,17 @@
     "cash": 1710,
     "cur": "$"
    }
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
+   "model": "Must HBP19-3524 VPM 3 кВт 25.6V 125Ah",
+   "kw": 3,
+   "kwh": 3.2,
+   "volt": "24",
+   "ph": 1,
+   "sup": "Avtonomka",
+   "avail": "soon"
   },
   {
    "cat": "apt",
