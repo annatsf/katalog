@@ -4479,9 +4479,9 @@
    "kwh": 16.08,
    "hv": true,
    "price": {
-    "cash": 1770,
+    "cash": 1900,
     "cur": "у.е.",
-    "vat": 1990
+    "vat": 2200
    },
    "ds": "https://drive.google.com/file/d/1O2WQEq4Xekvqq_nOEvhy5pz7TEOUMzwJ/view?usp=sharing"
   },
@@ -4495,7 +4495,7 @@
    "price": {
     "cash": 965,
     "cur": "у.е.",
-    "vat": 1080
+    "vat": 1120
    }
   },
   {
@@ -9238,13 +9238,13 @@
   },
   {
    "cat": "bat",
-   "model": "Аккумулятор FelicityESS FLB48314TG1-H (Heating) 48v 314Ah, BMS 160A@16S, 16kW, до 16 parallel, CAN&RS485, IP65, 6000Cycles, 895*450*235mm, 121kg Акция от 5 шт. — 1750.00 $ от 10 шт. — 1740.00 $",
+   "model": "Аккумулятор FelicityESS FLB48314TG1-H (Heating) 48v 314Ah, BMS 160A@16S, 16kW, до 16 parallel, CAN&RS485, IP65, 6000Cycles, 895*450*235mm, 121kg Акция от 5 шт. — 1740.00 $ от 10 шт. — 1730.00 $",
    "sup": "YugTorg",
    "avail": "yes",
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1760,
+    "cash": 1750,
     "cur": "у.е.",
     "vat": 2000
    }
@@ -11368,13 +11368,18 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция BLUETTI AC200P, 2000(max4800)W/2000Wh LiFePO4, MPPT VOC 35-150V/700W, 2×AC230V, 4*USB-15W, USB-C-60W, 27,5kg",
-   "kw": 0.7,
-   "kwh": 2,
+   "model": "Зарядная станция BLUETTI AC200PL, 2400(max3000)W/2304Wh LiFePO4, MPPT VOC 12-145V/1200W, 4×AC230V, 4*USB-15W, USB-C-60W, 28,3kg",
+   "kw": 1.2,
+   "kwh": 2.304,
    "volt": "hv",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no"
+   "avail": "no",
+   "price": {
+    "cash": 1040,
+    "cur": "у.е.",
+    "vat": 1250
+   }
   },
   {
    "cat": "apt",
@@ -12168,10 +12173,6 @@
    "watt": 650,
    "dim": null,
    "size": "large",
-   "price": {
-    "cash": 100,
-    "cur": "$"
-   },
    "ds": "https://drive.google.com/file/d/175_x5KQCxPrSXWAaVIkPfa6s-vgm04YV/view?usp=sharing"
   },
   {
@@ -13170,7 +13171,7 @@
    "kwh": 12,
    "hv": false,
    "price": {
-    "cash": 1500,
+    "cash": 1460,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
@@ -13798,14 +13799,13 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-12K-SG06LP1-EU-BM3 Deye WiFi (12 kW, 1 фаза, 3 MPPT, LV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 12,
    "ph": 1,
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1320,
-    "vat": 1580
+    "cash": 1320
    }
   },
   {
@@ -13876,7 +13876,7 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 2195,
+    "cash": 2280,
     "vat": 2440
    }
   },
@@ -14117,11 +14117,11 @@
   },
   {
    "cat": "inv",
-   "model": "Deye Мережевий інвертор SUN-10K-G02P1-EU-AM2 (10 kW, 1 фаза, 2 MPPT)",
+   "model": "https://helius.ua/product/merezhevyj-invertor-sun-10k-g-deye-wifi-10-kw-1-faza-2-mppt/",
    "sup": "Price H",
    "avail": "yes",
    "kw": 10,
-   "ph": 1,
+   "ph": null,
    "hv": false,
    "price": {
     "cur": "$",
@@ -15824,7 +15824,7 @@
    "volt": "48",
    "ph": null,
    "sup": "RaTech",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cur": "$",
     "cash": 1670,
