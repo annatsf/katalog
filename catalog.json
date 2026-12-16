@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -4110,7 +4110,7 @@
    "price": {
     "cash": 790,
     "cur": "у.е.",
-    "vat": 950
+    "vat": 940
    }
   },
   {
@@ -4121,9 +4121,9 @@
    "kwh": 5,
    "hv": false,
    "price": {
-    "cash": 780,
+    "cash": 760,
     "cur": "у.е.",
-    "vat": 930
+    "vat": 920
    },
    "ds": "https://drive.google.com/file/d/13XgNTbMR14KwYPdPGNOn0R_AVzgw7Y-p/view?usp=sharing"
   },
@@ -4163,7 +4163,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 800,
+    "cash": 780,
     "cur": "у.е.",
     "vat": 930
    }
@@ -4242,7 +4242,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1750,
+    "cash": 1700,
     "cur": "у.е.",
     "vat": 2050
    },
@@ -4489,7 +4489,7 @@
    "cat": "bat",
    "model": "Блок управления для батарей DEYE BOS-B-PDU-2-A, 200-1000Vdc, 180A, IP20, 789x526x167mm, 32kg (только комплектом с 8 АКБ) !!!",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "kwh": null,
    "hv": true,
    "price": {
@@ -4502,7 +4502,7 @@
    "cat": "bat",
    "model": "Стойка Deye BOS-B-RACK&Accessories 19 дюймов под 15 батарей BOS-B+1 место под блок управления, 2150x1136x800mm (только комплектом с 8 АКБ) !!!",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "kwh": null,
    "hv": true,
    "price": {
@@ -8920,7 +8920,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 750,
+    "cash": 720,
     "cur": "у.е.",
     "vat": 880
    }
@@ -9373,9 +9373,9 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 790,
+    "cash": 770,
     "cur": "у.е.",
-    "vat": 900
+    "vat": 880
    }
   },
   {
@@ -9637,27 +9637,37 @@
   },
   {
    "cat": "bat",
-   "model": "Аккумулятор FelicityESS FLH48314UCG1 (Heating) 48v 314Ah, BMS 160A@16S, 16kW, до 16 parallel, CAN&RS485, IP65, 6000Cycles, 895*450*235mm, 121kg",
-   "sup": "YugTorg",
-   "avail": "yes",
-   "kwh": 16,
-   "hv": false
-  },
-  {
-   "cat": "bat",
    "model": "Аккумулятор FelicityESS FLH48314UG1 48v 314Ah, BMS 160A@16S, 16kW, до 16 parallel, CAN&RS485, IP65, 6000Cycles, 895*450*235mm, 121kg",
-   "sup": "YugTorg",
-   "avail": "yes",
-   "kwh": 16,
-   "hv": false
-  },
-  {
-   "cat": "bat",
-   "model": "Аккумулятор FelicityESS FLH48314UMG1 48v 314Ah, BMS 160A@16S, 16kW, до 16 parallel, CAN&RS485, IP65, 6000Cycles, 895*450*235mm, 121kg",
    "sup": "YugTorg",
    "avail": "no",
    "kwh": 16,
    "hv": false
+  },
+  {
+   "cat": "bat",
+   "model": "Аккумуляторный модуль FelicityESS FLH48314UMG1 для HV‑системы, LiFePO₄, 51,2 В, 314 А·ч, 16,07 кВт·ч, 123 кг",
+   "sup": "YugTorg",
+   "avail": "no",
+   "kwh": null,
+   "hv": true,
+   "price": {
+    "cash": 1650,
+    "cur": "у.е.",
+    "vat": 1980
+   }
+  },
+  {
+   "cat": "bat",
+   "model": "Блок управления высоковольтной батареей FelicityESS FLH48314UCG1, BMS, CAN / RS485 / Ethernet / Wi‑Fi, IP20, 31,5 кг",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kwh": null,
+   "hv": false,
+   "price": {
+    "cash": 1200,
+    "cur": "у.е.",
+    "vat": 1450
+   }
   },
   {
    "cat": "apt",
@@ -11369,7 +11379,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция FOSSiBOT F2400, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 11,5-50V/500W, DC12V, 2×AC230V, 2*USB-18W, 3*USB-C-20W/1*100W, 22kg Акция от 5 шт. — 770.00 $ от 10 шт. — 760.00 $ от 50 шт. — 750.00 $",
+   "model": "Зарядная станция FOSSiBOT F2400, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 11,5-50V/500W, DC12V, 2×AC230V, 2*USB-18W, 3*USB-C-20W/1*100W, 22kg Акция от 5 шт. — 740.00 $ от 10 шт. — 730.00 $ от 20 шт. — 720.00 $ от 50 шт. — 710.00 $ от 100 шт. — 690.00 $",
    "kw": 2.4,
    "kwh": 2.048,
    "volt": "48",
@@ -11377,9 +11387,25 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 800,
+    "cash": 750,
     "cur": "у.е.",
-    "vat": 850
+    "vat": 800
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Зарядная станция FOSSiBOT F2400, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 11,5-50V/500W, DC12V, 2×AC230V, 2*USB-18W, 3*USB-C-20W/1*100W, 22kg Акция от 5 шт. — 750.00 $ от 10 шт. — 740.00 $ от 20 шт. — 730.00 $ от 50 шт. — 710.00 $ от 100 шт. — 690.00 $",
+   "kw": 2.4,
+   "kwh": 2.048,
+   "volt": "48",
+   "ph": null,
+   "sup": "YugTorg",
+   "avail": "yes",
+   "price": {
+    "cash": 750,
+    "cur": "у.е.",
+    "vat": 800
    }
   },
   {
@@ -12825,6 +12851,20 @@
   },
   {
    "cat": "pan",
+   "model": "Сонячна панель JA Solar JAM54D40 LB 465W Bifacial, Black Frame (465 Вт)",
+   "sup": "Intersolar",
+   "avail": "soon",
+   "watt": 465,
+   "dim": null,
+   "size": "small",
+   "price": {
+    "cash": 79,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1v2BaDhnuYO_-CSBHEQ8NCI36txrRnEUI/view?usp=sharing"
+  },
+  {
+   "cat": "pan",
    "model": "Сонячна панель Jinko Tiger Neo N-type 72HL4-590BDV Bifacical (590 Вт) (2278×1134×30mm)",
    "sup": "Intersolar",
    "avail": "yes",
@@ -13066,7 +13106,7 @@
    "sup": "Intersolar",
    "avail": "yes",
    "price": {
-    "cash": 890,
+    "cash": 860,
     "cur": "$"
    }
   },
@@ -13240,28 +13280,25 @@
   },
   {
    "cat": "bat",
-   "model": "BMS Модуль Deye BOS-G-PDU-2 (для BOS-G-Pro 5,1)",
-   "sup": "Intersolar",
-   "avail": "yes",
-   "kwh": null,
-   "hv": true,
-   "price": {
-    "cash": 830,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "bat",
    "model": "Акумуляторна батарея модульна Deye BOS-G-Pack5,1 Pro 51,2V (100A)",
    "sup": "Intersolar",
-   "avail": "yes",
+   "avail": "soon",
    "kwh": null,
    "hv": true,
-   "price": {
-    "cash": 830,
-    "cur": "$"
-   },
    "ds": "https://drive.google.com/file/d/1KBwYAD5N_fOxcBkx5w4ItK2lm46XXc5C/view?usp=sharing"
+  },
+  {
+   "cat": "inv",
+   "model": "Deye Мережевий трифазний інвертор LIVOLTEK GT3-30KТ1 (30кВт)",
+   "sup": "Intersolar",
+   "avail": "yes",
+   "kw": 30,
+   "ph": 3,
+   "hv": false,
+   "price": {
+    "cash": 1132,
+    "cur": "$"
+   }
   },
   {
    "cat": "inv",
