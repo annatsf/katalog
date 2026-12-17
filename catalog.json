@@ -4449,7 +4449,7 @@
    "cat": "bat",
    "model": "Стойка Deye BOS-A-Rack-11 19 дюймов под 10 батарей BOS-A+1 место под блок управления BOS-A",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "kwh": null,
    "hv": true,
    "price": {
@@ -4462,7 +4462,7 @@
    "cat": "bat",
    "model": "Стойка Deye BOS-A-Rack-14 19 дюймов под 13 батарей BOS-A+1 место под блок управления BOS-A",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "kwh": null,
    "hv": true,
    "price": {
@@ -4620,11 +4620,11 @@
    "volt": "hv",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "price": {
-    "cash": 850,
+    "cash": 765,
     "cur": "у.е.",
-    "vat": 1016
+    "vat": 940
    }
   },
   {
@@ -4636,11 +4636,11 @@
    "volt": "hv",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "price": {
-    "cash": 1188,
+    "cash": 1080,
     "cur": "у.е.",
-    "vat": 1425
+    "vat": 1295
    }
   },
   {
@@ -4734,9 +4734,9 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 1842,
+    "cash": 1682,
     "cur": "у.е.",
-    "vat": 2211
+    "vat": 2020
    }
   },
   {
@@ -4748,11 +4748,11 @@
    "volt": "hv",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "price": {
-    "cash": 2962,
+    "cash": 2859,
     "cur": "у.е.",
-    "vat": 3553
+    "vat": 3430
    }
   },
   {
@@ -4766,9 +4766,9 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 4202,
+    "cash": 3837,
     "cur": "у.е.",
-    "vat": 5042
+    "vat": 4605
    }
   },
   {
@@ -4782,9 +4782,9 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 4675,
+    "cash": 4265,
     "cur": "у.е.",
-    "vat": 5610
+    "vat": 4605
    }
   },
   {
@@ -12844,7 +12844,7 @@
    "cat": "pan",
    "model": "Сонячна панель JA Solar JAM54D40 LB 465W Bifacial, Black Frame (465 Вт)",
    "sup": "Intersolar",
-   "avail": "soon",
+   "avail": "yes",
    "watt": 465,
    "dim": null,
    "size": "small",
@@ -12918,7 +12918,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 520,
+    "cash": 510,
     "cur": "$"
    }
   },
@@ -12957,7 +12957,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1420,
+    "cash": 1400,
     "cur": "$"
    }
   },
@@ -12970,7 +12970,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1420,
+    "cash": 1400,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1_2IJVisGWHWa-_OaFEXJv5Z1QKdz5iT_/view?usp=sharing"
@@ -12984,7 +12984,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1490,
+    "cash": 1450,
     "cur": "$"
    }
   },
@@ -13011,7 +13011,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1870,
+    "cash": 1840,
     "cur": "$"
    }
   },
@@ -13052,7 +13052,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1770,
+    "cash": 1750,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
@@ -13224,7 +13224,7 @@
    "ph": 3,
    "hv": true,
    "price": {
-    "cash": 2470,
+    "cash": 2380,
     "cur": "$"
    }
   },
@@ -14058,7 +14058,7 @@
    "volt": "48",
    "ph": 3,
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cur": "$",
     "cash": 1730
@@ -16570,7 +16570,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 730,
+    "cash": 700,
     "cur": "$"
    }
   },
