@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -5369,9 +5369,9 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 260,
+    "cash": 240,
     "cur": "у.е.",
-    "vat": 290
+    "vat": 260
    }
   },
   {
@@ -10900,7 +10900,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "price": {
     "cash": 250,
     "cur": "у.е.",
@@ -11122,7 +11122,7 @@
    "price": {
     "cash": 650,
     "cur": "у.е.",
-    "vat": 730
+    "vat": 700
    }
   },
   {
@@ -11442,7 +11442,7 @@
    "price": {
     "cash": 740,
     "cur": "у.е.",
-    "vat": 830
+    "vat": 770
    }
   },
   {
@@ -15469,8 +15469,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 800,
-    "vat": 930
+    "cash": 750,
+    "vat": 872
    }
   },
   {
@@ -15498,8 +15498,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1050,
-    "vat": 1221
+    "cash": 1000,
+    "vat": 1163
    }
   },
   {
@@ -15512,8 +15512,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1430,
-    "vat": 1682
+    "cash": 1350,
+    "vat": 1570
    },
    "ds": "https://drive.google.com/file/d/1_2IJVisGWHWa-_OaFEXJv5Z1QKdz5iT_/view?usp=sharing"
   },
@@ -15527,8 +15527,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1520,
-    "vat": 1768
+    "cash": 1450,
+    "vat": 1686
    },
    "ds": "https://drive.google.com/file/d/1_2IJVisGWHWa-_OaFEXJv5Z1QKdz5iT_/view?usp=sharing"
   },
@@ -15542,8 +15542,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1520,
-    "vat": 1788
+    "cash": 1430,
+    "vat": 1663
    }
   },
   {
@@ -15557,7 +15557,7 @@
    "price": {
     "cur": "$",
     "cash": 1850,
-    "vat": 2176
+    "vat": 2152
    }
   },
   {
@@ -15570,8 +15570,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1480,
-    "vat": 1741
+    "cash": 1410,
+    "vat": 1640
    },
    "ds": "https://drive.google.com/file/d/1WJygXNdcUWrtCPcCqOQH5CmbOdM6nDnY/view?usp=sharing"
   },
@@ -15585,8 +15585,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1520,
-    "vat": 1767
+    "cash": 1470,
+    "vat": 1709
    },
    "ds": "https://drive.google.com/file/d/1hGX6j6uoUI9QYryLCyi6PxDZD84B1s3i/view?usp=sharing"
   },
@@ -15600,8 +15600,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1820,
-    "vat": 2116
+    "cash": 1780,
+    "vat": 2070
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
   },
@@ -15615,8 +15615,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 2270,
-    "vat": 2640
+    "cash": 2200,
+    "vat": 2558
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
   },
@@ -15769,8 +15769,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 755,
-    "vat": 936
+    "cash": 730,
+    "vat": 850
    }
   },
   {
@@ -15782,8 +15782,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 750,
-    "vat": 924
+    "cash": 720,
+    "vat": 840
    },
    "ds": "https://drive.google.com/file/d/13XgNTbMR14KwYPdPGNOn0R_AVzgw7Y-p/view?usp=sharing"
   },
@@ -15796,8 +15796,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1475,
-    "vat": 1800
+    "cash": 1430,
+    "vat": 1665
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
   },
@@ -15810,8 +15810,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1725,
-    "vat": 2006
+    "cash": 1690,
+    "vat": 1970
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
   },
@@ -15827,8 +15827,8 @@
    "avail": "yes",
    "price": {
     "cur": "$",
-    "cash": 1670,
-    "vat": 2004
+    "cash": 1650,
+    "vat": 1920
    }
   },
   {
@@ -15844,7 +15844,7 @@
    "price": {
     "cur": "$",
     "cash": 1680,
-    "vat": 2016
+    "vat": 1955
    }
   },
   {
