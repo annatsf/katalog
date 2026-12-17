@@ -9292,7 +9292,7 @@
    "cat": "bat",
    "model": "Аккумулятор FelicityESS LiFePO4 FLA48460TG2-EU 51.2V 460Ah, BMS 250/500A@16S, 23.5kWh, до 15 parallel, CAN&RS485, Wi-Fi, Bluetooth, IP21, 6000Cycles, 570*250*980mm, 186.5KG",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "kwh": 23.5,
    "hv": false,
    "price": {
@@ -10062,7 +10062,7 @@
    "volt": null,
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "price": {
     "cash": 75000,
     "cur": null
@@ -11884,7 +11884,7 @@
    "volt": "hv",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 2600,
     "cur": "у.е.",
@@ -12164,16 +12164,6 @@
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13GG3BDC5RbO35GY8Xzrq_ozfFmPNb6se/view?usp=sharing"
-  },
-  {
-   "cat": "pan",
-   "model": "Longi Hi-MO X10 LR7-72HVD 650W (двухсторонние)",
-   "sup": "Sakoenergy",
-   "avail": "soon",
-   "watt": 650,
-   "dim": null,
-   "size": "large",
-   "ds": "https://drive.google.com/file/d/175_x5KQCxPrSXWAaVIkPfa6s-vgm04YV/view?usp=sharing"
   },
   {
    "cat": "pan",
@@ -13595,7 +13585,7 @@
    "cat": "bat",
    "model": "Акумуляторна батарея SE-F12 С Deye (LiFePO4 51,2V 230Ah 11.8 kWh)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": 11.8,
    "hv": false,
    "price": {
@@ -14275,7 +14265,7 @@
    "cat": "inv",
    "model": "Deye Система зберігання енергії P100-6-H FoxESS Avocado logo (Гібридний інвертор (6 кВт, 1 фаза, 3 MPPT), Акумуляторна батарея 10 кВт, BMS)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 6,
    "ph": 1,
    "hv": false,
@@ -15231,7 +15221,7 @@
    "kwh": null,
    "hv": false,
    "price": {
-    "cash": 753,
+    "cash": 737,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13XgNTbMR14KwYPdPGNOn0R_AVzgw7Y-p/view?usp=sharing"
