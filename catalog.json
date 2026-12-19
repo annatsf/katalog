@@ -6743,7 +6743,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 1650,
+    "cash": 1590,
     "cur": "у.е.",
     "vat": 1900
    }
@@ -9147,7 +9147,7 @@
    "kwh": 14.3,
    "hv": false,
    "price": {
-    "cash": 1680,
+    "cash": 1650,
     "cur": "у.е.",
     "vat": 1900
    }
@@ -9373,7 +9373,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 770,
+    "cash": 730,
     "cur": "у.е.",
     "vat": 880
    }
@@ -11620,11 +11620,11 @@
    "volt": "hv",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
-    "cash": 1480,
+    "cash": 1450,
     "cur": "у.е.",
-    "vat": 1640
+    "vat": 1600
    }
   },
   {
