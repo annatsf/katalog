@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -5447,7 +5447,7 @@
    "volt": "24",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "soon",
    "price": {
     "cash": 280,
     "cur": "у.е.",
@@ -5538,7 +5538,7 @@
    "volt": "24",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 300,
     "cur": "у.е.",
@@ -5698,7 +5698,7 @@
    "volt": "48",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "price": {
     "cash": 430,
     "cur": "у.е.",
@@ -6163,7 +6163,7 @@
    "volt": "12",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 180,
     "cur": "у.е.",
@@ -7830,7 +7830,7 @@
    "volt": "12",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 260,
     "cur": "у.е.",
@@ -8065,7 +8065,7 @@
    "volt": "12",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 520,
     "cur": "у.е.",
@@ -10616,7 +10616,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 950,
     "cur": "у.е.",
