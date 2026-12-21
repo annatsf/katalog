@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -4242,7 +4242,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1680,
+    "cash": 1688,
     "cur": "у.е.",
     "vat": 2050
    },
@@ -9251,13 +9251,13 @@
   },
   {
    "cat": "bat",
-   "model": "Аккумулятор FelicityESS LiFePO4 FLA48314-EU 51.2V 314Ah, BMS 160/300A@16S, 16kWh, до 15 parallel, CAN&RS485, IP21, 8000Cycles, 435*880*247mm, 121.5KG Акция от 5 шт. — 1670.00 $ от 10 шт. — 1660.00 $ от 20 шт. — 1650.00 $",
+   "model": "Аккумулятор FelicityESS LiFePO4 FLA48314-EU 51.2V 314Ah, BMS 160/300A@16S, 16kWh, до 15 parallel, CAN&RS485, IP21, 8000Cycles, 435*880*247mm, 121.5KG Акция от 5 шт. — 1640.00 $ от 10 шт. — 1630.00 $",
    "sup": "YugTorg",
    "avail": "yes",
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1680,
+    "cash": 1650,
     "cur": "у.е.",
     "vat": 1900
    }
@@ -11152,9 +11152,9 @@
    "sup": "YugTorg",
    "avail": "soon",
    "price": {
-    "cash": 510,
+    "cash": 480,
     "cur": "у.е.",
-    "vat": 560
+    "vat": 520
    }
   },
   {
@@ -11384,7 +11384,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция FOSSiBOT F2400, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 11,5-50V/500W, DC12V, 2×AC230V, 2*USB-18W, 3*USB-C-20W/1*100W, 22kg Акция от 5 шт. — 740.00 $ от 10 шт. — 730.00 $ от 20 шт. — 720.00 $ от 50 шт. — 710.00 $ от 100 шт. — 690.00 $",
+   "model": "Зарядная станция FOSSiBOT F2400, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 11,5-50V/500W, DC12V, 2×AC230V, 2*USB-18W, 3*USB-C-20W/1*100W, 22kg Акция от 5 шт. — 730.00 $ от 10 шт. — 720.00 $ от 20 шт. — 710.00 $ от 50 шт. — 700.00 $ от 100 шт. — 690.00 $",
    "kw": 2.4,
    "kwh": 2.048,
    "volt": "48",
@@ -11392,23 +11392,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 750,
-    "cur": "у.е.",
-    "vat": 800
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "st",
-   "model": "Зарядная станция FOSSiBOT F2400, 2400(max4800)W/2048Wh LiFePO4, MPPT VOC 11,5-50V/500W, DC12V, 2×AC230V, 2*USB-18W, 3*USB-C-20W/1*100W, 22kg Акция от 5 шт. — 750.00 $ от 10 шт. — 740.00 $ от 20 шт. — 730.00 $ от 50 шт. — 710.00 $ от 100 шт. — 690.00 $",
-   "kw": 2.4,
-   "kwh": 2.048,
-   "volt": "48",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "yes",
-   "price": {
-    "cash": 750,
+    "cash": 740,
     "cur": "у.е.",
     "vat": 800
    }
@@ -11518,7 +11502,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция FOSSiBOT F3000, 3000(max6000)W/2048Wh LiFePO4, MPPT VOC 12-60V/1200W, 3×AC230V, 2*USB-18W, USB-C-30W, USB-C-100W, 19,2kg Акция от 5 шт. — 780.00 $ от 10 шт. — 770.00 $ от 50 шт. — 760.00 $",
+   "model": "Зарядная станция FOSSiBOT F3000, 3000(max6000)W/2048Wh LiFePO4, MPPT VOC 12-60V/1200W, 3×AC230V, 2*USB-18W, USB-C-30W, USB-C-100W, 19,2kg Акция от 5 шт. — 740.00 $ от 10 шт. — 730.00 $ от 50 шт. — 710.00 $",
    "kw": 1.2,
    "kwh": 2.048,
    "volt": "48",
@@ -11526,7 +11510,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 800,
+    "cash": 750,
     "cur": "у.е.",
     "vat": 840
    }
@@ -11622,9 +11606,9 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 1450,
+    "cash": 1400,
     "cur": "у.е.",
-    "vat": 1600
+    "vat": 1520
    }
   },
   {
