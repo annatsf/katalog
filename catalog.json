@@ -14885,7 +14885,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1151,
+    "cash": 1054,
     "cur": "$"
    }
   },
@@ -15032,12 +15032,12 @@
    "cat": "inv",
    "model": "Deye SUN-15K-SG05LP3-EU-SM2",
    "sup": "Solarity",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 15,
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1935,
+    "cash": 1828,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
@@ -15102,7 +15102,7 @@
    "hv": true,
    "price": {
     "cash": 2581,
-    "vat": 3333,
+    "vat": 3118,
     "cur": "$"
    }
   },
@@ -15125,7 +15125,7 @@
    "hv": true,
    "price": {
     "cash": 4194,
-    "vat": 5054,
+    "vat": 4839,
     "cur": "$"
    }
   },
@@ -15139,7 +15139,7 @@
    "hv": true,
    "price": {
     "cash": 5484,
-    "vat": 6989,
+    "vat": 6774,
     "cur": "$"
    }
   },
@@ -16381,7 +16381,11 @@
    "volt": "24",
    "ph": 1,
    "sup": "Avtonomka",
-   "avail": "soon"
+   "avail": "yes",
+   "price": {
+    "cash": 290,
+    "cur": "$"
+   }
   },
   {
    "cat": "apt",
@@ -16430,7 +16434,7 @@
    "cat": "inv",
    "model": "Deye SUN-8K-SG06LP1-EU-BM3 8 кВт 48 В 1 фаза WiFi",
    "sup": "Avtonomka",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 8,
    "ph": 1,
    "hv": false,
@@ -16475,19 +16479,6 @@
    "hv": false,
    "price": {
     "cash": 700,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "inv",
-   "model": "Felicity IVAM6048P1G1 48В 6 кВт",
-   "sup": "Avtonomka",
-   "avail": "yes",
-   "kw": 6,
-   "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 500,
     "cur": "$"
    }
   },
@@ -16538,7 +16529,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1720,
+    "cash": 1690,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
@@ -16602,21 +16593,6 @@
   {
    "cat": "apt",
    "kind": "bat",
-   "model": "Dyness BX51100 51.2V 100Ah TRADE-IN, 5.12kwh LiFePo4",
-   "kw": null,
-   "kwh": 5.12,
-   "volt": "48",
-   "ph": null,
-   "sup": "Avtonomka",
-   "avail": "yes",
-   "price": {
-    "cash": 710,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
    "model": "MUST LP15-12100, 12V 100Ah, 10.5 кг, LiFePO4, тільки в комплекті з інвертором",
    "kw": null,
    "kwh": 1.2,
@@ -16634,11 +16610,7 @@
    "volt": "24",
    "ph": null,
    "sup": "Avtonomka",
-   "avail": "soon",
-   "price": {
-    "cash": 510,
-    "cur": "$"
-   }
+   "avail": "soon"
   },
   {
    "cat": "apt",
@@ -16722,6 +16694,18 @@
   },
   {
    "cat": "bat",
+   "model": "Felicity FLS48100SG2 51.2V 100Ah LiFePO4",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kwh": 5.12,
+   "hv": false,
+   "price": {
+    "cash": 740,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "bat",
    "model": "Felicity FLB48206WG1-H 51.2V 206Ah LiFePO4, з підігрівом",
    "sup": "Avtonomka",
    "avail": "yes",
@@ -16752,7 +16736,7 @@
    "kwh": 11.78,
    "hv": false,
    "price": {
-    "cash": 1370,
+    "cash": 1360,
     "cur": "$"
    }
   },
@@ -16852,7 +16836,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 700,
+    "cash": 630,
     "cur": "$"
    }
   },
@@ -16867,7 +16851,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 660,
+    "cash": 620,
     "cur": "$"
    }
   },
@@ -16882,7 +16866,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 1050,
+    "cash": 990,
     "cur": "$"
    }
   },
