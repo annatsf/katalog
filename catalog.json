@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -4489,7 +4489,7 @@
    "cat": "bat",
    "model": "Блок управления для батарей DEYE BOS-B-PDU-2-A, 200-1000Vdc, 180A, IP20, 789x526x167mm, 32kg (только комплектом с 8 АКБ) !!!",
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "kwh": null,
    "hv": true,
    "price": {
@@ -8065,7 +8065,7 @@
    "volt": "12",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "soon",
    "price": {
     "cash": 520,
     "cur": "у.е.",
@@ -10046,7 +10046,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "no",
    "price": {
     "cash": 350,
     "cur": "у.е.",
@@ -11152,9 +11152,9 @@
    "sup": "YugTorg",
    "avail": "soon",
    "price": {
-    "cash": 480,
+    "cash": 510,
     "cur": "у.е.",
-    "vat": 520
+    "vat": 560
    }
   },
   {
@@ -11424,7 +11424,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 740,
+    "cash": 720,
     "cur": "у.е.",
     "vat": 770
    }
@@ -11688,7 +11688,7 @@
    "price": {
     "cash": 1300,
     "cur": "у.е.",
-    "vat": 1440
+    "vat": 1400
    }
   },
   {
