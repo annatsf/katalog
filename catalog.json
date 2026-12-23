@@ -6275,7 +6275,7 @@
    "volt": "12",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "soon",
    "price": {
     "cash": 195,
     "cur": "у.е.",
@@ -12909,7 +12909,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 510,
+    "cash": 480,
     "cur": "$"
    }
   },
@@ -13073,7 +13073,7 @@
    "sup": "Intersolar",
    "avail": "yes",
    "price": {
-    "cash": 730,
+    "cash": 690,
     "cur": "$"
    }
   },
