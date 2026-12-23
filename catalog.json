@@ -16363,7 +16363,11 @@
    "volt": "12",
    "ph": 1,
    "sup": "Avtonomka",
-   "avail": "soon"
+   "avail": "yes",
+   "price": {
+    "cash": 250,
+    "cur": "$"
+   }
   },
   {
    "cat": "apt",
