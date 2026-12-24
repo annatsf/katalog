@@ -4475,7 +4475,7 @@
    "cat": "bat",
    "model": "Акумуляторная батарея High-Voltage DEYE BOS-B-Pack16-A3 LiFePO4 HV, 51.2V 314Ah, 16.08KW/h, BMS180A, 6000 cycles, IP20, 795x526x274mm, 132kg",
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "kwh": 16.08,
    "hv": true,
    "price": {
@@ -4502,7 +4502,7 @@
    "cat": "bat",
    "model": "Стойка Deye BOS-B-RACK&Accessories 19 дюймов под 15 батарей BOS-B+1 место под блок управления, 2150x1136x800mm (только комплектом с 8 АКБ) !!!",
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "kwh": null,
    "hv": true,
    "price": {
@@ -9970,7 +9970,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 350,
     "cur": "у.е.",
@@ -10703,7 +10703,7 @@
   {
    "cat": "apt",
    "kind": "st",
-   "model": "Зарядная станция FOSSiBOT FDC300, 300W/288Wh LiFePO4, MPPT VOC 11.5-28V/120W, 1xUSB-A 18W 2xUSB-C 140W 1xUSB-C 30W, 2.7kg",
+   "model": "Зарядная станция FOSSiBOT FDC300, 300W/288Wh LiFePO4, MPPT VOC 11.5-28V/120W, 1xUSB-A 18W 2xUSB-C 140W 1xUSB-C 30W, 2.7kg Q4",
    "kw": 0.3,
    "kwh": 0.288,
    "volt": "24",
@@ -12231,7 +12231,7 @@
    "sup": "Sakoenergy",
    "avail": "yes",
    "price": {
-    "cash": 530,
+    "cash": 500,
     "cur": "$"
    }
   },
@@ -12344,14 +12344,10 @@
    "cat": "inv",
    "model": "Deye SUN-6K-SG05LP1-EU",
    "sup": "Sakoenergy",
-   "avail": "yes",
+   "avail": "no",
    "kw": 6,
    "ph": 1,
    "hv": false,
-   "price": {
-    "cash": 800,
-    "cur": "$"
-   },
    "ds": "https://drive.google.com/file/d/1YHCxJQRYnJ22ErJt5DtO5X7xYQk78zOs/view?usp=sharing"
   },
   {
@@ -12491,7 +12487,11 @@
    "avail": "yes",
    "kw": 30,
    "ph": 3,
-   "hv": true
+   "hv": true,
+   "price": {
+    "cash": 2330,
+    "cur": "$"
+   }
   },
   {
    "cat": "inv",
@@ -12500,7 +12500,11 @@
    "avail": "yes",
    "kw": 50,
    "ph": 3,
-   "hv": true
+   "hv": true,
+   "price": {
+    "cash": 3900,
+    "cur": "$"
+   }
   },
   {
    "cat": "inv",
@@ -16377,7 +16381,7 @@
    "ph": null,
    "hv": false,
    "price": {
-    "cash": 400,
+    "cash": 392,
     "cur": "$"
    }
   },
@@ -16457,7 +16461,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 700,
+    "cash": 665,
     "cur": "$"
    }
   },
