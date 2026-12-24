@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -6363,66 +6363,6 @@
    }
   },
   {
-   "cat": "bat",
-   "model": "Комплект переходных силовых кабелей для подключения BMS BOS-G HVB750V/100A-EU к аккумуляторам DEYE BOS-G PRO LiFePO4 HV",
-   "sup": "YugTorg",
-   "avail": "no",
-   "kwh": null,
-   "hv": true,
-   "ds": "https://drive.google.com/file/d/1KBwYAD5N_fOxcBkx5w4ItK2lm46XXc5C/view?usp=sharing"
-  },
-  {
-   "cat": "bat",
-   "model": "Комплект силовых кабелей для подключения шины АКБ Deye RW6.1 Pro-B (под клему M6)",
-   "sup": "YugTorg",
-   "avail": "no",
-   "kwh": null,
-   "hv": false,
-   "price": {
-    "cash": 40,
-    "cur": "у.е.",
-    "vat": 40
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея ANENJI ANJ-12V-300AH-PX LiFePO4 12,8V 304Ah, 3.84kWh, BMS150A@4S, 6000 cycles, 522x268x220, 26kg",
-   "kw": null,
-   "kwh": 3.84,
-   "volt": "12",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 500,
-    "cur": "у.е.",
-    "vat": 550
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея ANENJI ANJ-LP04-12V-100A-PX LiFePO4 12,8V 100Ah, 1,28kWh, BMS50A@4S, 6000 cycles, 330x173x221, 11kg",
-   "kw": null,
-   "kwh": 1.28,
-   "volt": "12",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no"
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея ANENJI ANJ-LP04-24V-100A-PX LiFePO4 25,6V 100Ah, 2,56kWh, BMS50A@4S, 6000 cycles, 522x238x222, 21kg",
-   "kw": null,
-   "kwh": 2.56,
-   "volt": "24",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no"
-  },
-  {
    "cat": "apt",
    "kind": "bat",
    "model": "Аккумуляторная батарея JSDS LiFePO4 12100 12,8V 100Ah, 1,28kWh, BMS50A@4S, 6000 cycles, 260x168x215, 10kg",
@@ -6513,22 +6453,6 @@
     "cash": 770,
     "cur": "у.е.",
     "vat": 900
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея Pylontech US2000 50AH/48V ((Ш)442*(В)89*(Г)410), 24kg",
-   "kw": null,
-   "kwh": 2.4,
-   "volt": "48",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 670,
-    "cur": "у.е.",
-    "vat": 800
    }
   },
   {
@@ -6763,17 +6687,6 @@
     "cur": "у.е.",
     "vat": 250
    }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея ANENJI ANJ-25.6V-100AH-S LiFePO4 25,6V 100Ah, 2,56kWh, BMS100A@8S, 6000 cycles, 522x238x222, 22kg",
-   "kw": null,
-   "kwh": 2.56,
-   "volt": "24",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no"
   },
   {
    "cat": "apt",
@@ -10057,7 +9970,7 @@
    "volt": "48",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "soon",
    "price": {
     "cash": 350,
     "cur": "у.е.",
