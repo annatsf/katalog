@@ -13128,7 +13128,7 @@
    "volt": "hv",
    "ph": null,
    "sup": "Intersolar",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 780,
     "cur": "$"
