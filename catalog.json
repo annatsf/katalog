@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -6332,38 +6332,6 @@
   },
   {
    "cat": "apt",
-   "kind": "inv",
-   "model": "Автономный инвертор (off-grid) WITSLOR HF6248-B, 1Ф-6,2kW, 48V, ток заряда 10-100А, 200-400V, MPPT 90-500VDC, PV 500VDC, 12kg",
-   "kw": 6.2,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 390,
-    "cur": "у.е.",
-    "vat": 390
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Автономный инвертор (off-grid) WITSLOR HF11048-B, 1Ф-11kW, 48V, ток заряда 10-120А, 200-400V, Dual MPPT 90-500VDC, PV 500VDC, 19kg",
-   "kw": 11,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
-   "sup": "YugTorg",
-   "avail": "no",
-   "price": {
-    "cash": 590,
-    "cur": "у.е.",
-    "vat": 680
-   }
-  },
-  {
-   "cat": "apt",
    "kind": "bat",
    "model": "Аккумуляторная батарея JSDS LiFePO4 12100 12,8V 100Ah, 1,28kWh, BMS50A@4S, 6000 cycles, 260x168x215, 10kg",
    "kw": null,
@@ -6974,17 +6942,6 @@
     "cur": "у.е.",
     "vat": 750
    }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Аккумуляторная батарея Eco-Worthy LiFePO4 12,8V 100Ah,(50/100A), -7°C до 60°C, винт M8, 260х168х214 мм. 11,6 кг",
-   "kw": null,
-   "kwh": 1.28,
-   "volt": "12",
-   "ph": null,
-   "sup": "YugTorg",
-   "avail": "no"
   },
   {
    "cat": "apt",
@@ -8409,7 +8366,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 510,
+    "cash": 470,
     "cur": "у.е.",
     "vat": 520
    }
@@ -8425,7 +8382,7 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 520,
+    "cash": 490,
     "cur": "у.е.",
     "vat": 540
    }
