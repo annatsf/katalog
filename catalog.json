@@ -8706,13 +8706,13 @@
   },
   {
    "cat": "bat",
-   "model": "Аккумулятор FelicityESS LiFePO4 FLA48100-EU 51.2V 100Ah, BMS 100/150A@16S, 5.12kWh, до 15 parallel, CAN&RS485, IP21, 6000Cycles, 775*425*209mm, 55KG Акция от 5 шт. — 730.00 $ от 20 шт. — 720.00 $",
+   "model": "Аккумулятор FelicityESS LiFePO4 FLA48100-EU 51.2V 100Ah, BMS 100/150A@16S, 5.12kWh, до 15 parallel, CAN&RS485, IP21, 6000Cycles, 775*425*209mm, 55KG Акция от 5 шт. — 715.00 $ от 20 шт. — 710.00 $",
    "sup": "YugTorg",
    "avail": "yes",
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 740,
+    "cash": 720,
     "cur": "у.е.",
     "vat": 900
    }
@@ -9132,13 +9132,13 @@
   },
   {
    "cat": "bat",
-   "model": "Аккумулятор FelicityESS LiFePO4 FLA48314-EU 51.2V 314Ah, BMS 160/300A@16S, 16kWh, до 15 parallel, CAN&RS485, IP21, 8000Cycles, 435*880*247mm, 121.5KG Акция от 5 шт. — 1640.00 $ от 10 шт. — 1630.00 $",
+   "model": "Аккумулятор FelicityESS LiFePO4 FLA48314-EU 51.2V 314Ah, BMS 160/300A@16S, 16kWh, до 15 parallel, CAN&RS485, IP21, 8000Cycles, 435*880*247mm, 121.5KG Акция от 5 шт. — 1620.00 $",
    "sup": "YugTorg",
    "avail": "yes",
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1650,
+    "cash": 1630,
     "cur": "у.е.",
     "vat": 1900
    }
