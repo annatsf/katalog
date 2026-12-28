@@ -9518,14 +9518,6 @@
   },
   {
    "cat": "bat",
-   "model": "Аккумулятор FelicityESS FLH48314UG1 48v 314Ah, BMS 160A@16S, 16kW, до 16 parallel, CAN&RS485, IP65, 6000Cycles, 895*450*235mm, 121kg",
-   "sup": "YugTorg",
-   "avail": "yes",
-   "kwh": 16,
-   "hv": false
-  },
-  {
-   "cat": "bat",
    "model": "Аккумуляторный модуль FelicityESS FLH48314UMG1 для HV‑системы, LiFePO₄, 51,2 В, 314 А·ч, 16,07 кВт·ч, 123 кг",
    "sup": "YugTorg",
    "avail": "yes",
@@ -9549,6 +9541,14 @@
     "cur": "у.е.",
     "vat": 1450
    }
+  },
+  {
+   "cat": "bat",
+   "model": "Монтажный комплект Felicitysolar FLH48314UG1 Accessory Kit для высоковольтной аккумуляторной системы",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kwh": null,
+   "hv": false
   },
   {
    "cat": "apt",
@@ -13422,13 +13422,12 @@
    "cat": "bat",
    "model": "Акумуляторна батарея SE-F5 Pro-С Deye (LiFePO4 51,2V 100Ah 5,12kWh)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": 5.12,
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 705,
-    "vat": 840
+    "cash": 705
    },
    "ds": "https://drive.google.com/file/d/13XgNTbMR14KwYPdPGNOn0R_AVzgw7Y-p/view?usp=sharing"
   },
@@ -16224,7 +16223,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 250,
+    "cash": 240,
     "cur": "$"
    }
   },
@@ -16284,7 +16283,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 400,
+    "cash": 392,
     "cur": "$"
    }
   },
@@ -16297,7 +16296,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 520,
+    "cash": 495,
     "cur": "$"
    }
   },
@@ -16323,7 +16322,7 @@
    "ph": null,
    "hv": false,
    "price": {
-    "cash": 300,
+    "cash": 290,
     "cur": "$"
    }
   },
@@ -16336,7 +16335,7 @@
    "ph": null,
    "hv": false,
    "price": {
-    "cash": 392,
+    "cash": 380,
     "cur": "$"
    }
   },
@@ -16362,7 +16361,7 @@
    "ph": null,
    "hv": false,
    "price": {
-    "cash": 570,
+    "cash": 550,
     "cur": "$"
    }
   },
@@ -16375,7 +16374,7 @@
    "ph": null,
    "hv": false,
    "price": {
-    "cash": 700,
+    "cash": 680,
     "cur": "$"
    }
   },
@@ -16400,7 +16399,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1690,
+    "cash": 1680,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1kQOYqIg_OWglAX8LWNRcVgH86fAMxGoe/view?usp=sharing"
@@ -16431,7 +16430,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 1250,
+    "cash": 1190,
     "cur": "$"
    }
   },
@@ -16446,20 +16445,9 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 1610,
+    "cash": 1552,
     "cur": "$"
    }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Dyness DL5.0C (Heating) 51.2V 100Ah LiFePO4, з підігрівом",
-   "kw": null,
-   "kwh": 5.12,
-   "volt": "48",
-   "ph": null,
-   "sup": "Avtonomka",
-   "avail": "soon"
   },
   {
    "cat": "apt",
@@ -16481,7 +16469,11 @@
    "volt": "24",
    "ph": null,
    "sup": "Avtonomka",
-   "avail": "soon"
+   "avail": "yes",
+   "price": {
+    "cash": 480,
+    "cur": "$"
+   }
   },
   {
    "cat": "apt",
@@ -16501,17 +16493,6 @@
   {
    "cat": "apt",
    "kind": "bat",
-   "model": "Must LP16-24300, 25.6V 300Ah, 68 кг, LiFePO4",
-   "kw": null,
-   "kwh": 7.68,
-   "volt": "24",
-   "ph": null,
-   "sup": "Avtonomka",
-   "avail": "soon"
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
    "model": "MUST LP16-48100 48V 100Ah, 44 кг, LiFePO4, тільки в комплекті з інвертором",
    "kw": null,
    "kwh": 4.8,
@@ -16523,17 +16504,6 @@
     "cash": 710,
     "cur": "$"
    }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "MUST LP16-48300, 51.2V 300Ah, 117 кг, LiFePO4",
-   "kw": null,
-   "kwh": 15.36,
-   "volt": "48",
-   "ph": null,
-   "sup": "Avtonomka",
-   "avail": "soon"
   },
   {
    "cat": "bat",
@@ -16615,7 +16585,7 @@
    "kwh": 11.78,
    "hv": false,
    "price": {
-    "cash": 1360,
+    "cash": 1340,
     "cur": "$"
    }
   },
