@@ -13141,6 +13141,19 @@
    }
   },
   {
+   "cat": "inv",
+   "model": "Мережевий трифазний інвертор Deye SUN-50K-G04 (50 кВт)",
+   "sup": "Intersolar",
+   "avail": "yes",
+   "kw": 50,
+   "ph": 3,
+   "hv": false,
+   "price": {
+    "cash": 1440,
+    "cur": "$"
+   }
+  },
+  {
    "cat": "pan",
    "model": "Сонячна панель Sunerise JC450-96M-210R - 460 Вт (Двостороння) Розміри: 1762*1134*30мм Вага: 24кг",
    "sup": "SunRise",
@@ -13304,11 +13317,12 @@
    "cat": "bat",
    "model": "Акумуляторна батарея BOS-GPack5.1 Deye (High-Voltage LiFePO4 51,2V 100Ah 5,12kWh)",
    "sup": "Price H",
-   "avail": "yes",
+   "avail": "soon",
    "kwh": 5.12,
    "hv": true,
    "price": {
     "cur": "$",
+    "cash": 750,
     "vat": 888
    },
    "ds": "https://drive.google.com/file/d/1KBwYAD5N_fOxcBkx5w4ItK2lm46XXc5C/view?usp=sharing"
@@ -16223,9 +16237,9 @@
    "volt": "24",
    "ph": 1,
    "sup": "Avtonomka",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
-    "cash": 210,
+    "cash": 220,
     "cur": "$"
    }
   },
@@ -16478,7 +16492,11 @@
    "volt": "24",
    "ph": null,
    "sup": "Avtonomka",
-   "avail": "soon"
+   "avail": "yes",
+   "price": {
+    "cash": 770,
+    "cur": "$"
+   }
   },
   {
    "cat": "apt",
@@ -16500,7 +16518,11 @@
    "volt": "48",
    "ph": null,
    "sup": "Avtonomka",
-   "avail": "soon"
+   "avail": "yes",
+   "price": {
+    "cash": 710,
+    "cur": "$"
+   }
   },
   {
    "cat": "apt",
@@ -16545,7 +16567,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 735,
+    "cash": 710,
     "cur": "$"
    }
   },
@@ -16557,7 +16579,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 740,
+    "cash": 710,
     "cur": "$"
    }
   },
@@ -16629,7 +16651,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1650,
+    "cash": 1600,
     "cur": "$"
    }
   },
@@ -16641,7 +16663,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1710,
+    "cash": 1700,
     "cur": "$"
    }
   },
