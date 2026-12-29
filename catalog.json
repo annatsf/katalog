@@ -5447,7 +5447,7 @@
    "volt": "24",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "yes",
    "price": {
     "cash": 280,
     "cur": "у.е.",
@@ -5570,7 +5570,7 @@
    "volt": "24",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "price": {
     "cash": 360,
     "cur": "у.е.",
@@ -8689,7 +8689,7 @@
    "volt": "24",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "soon",
+   "avail": "no",
    "price": {
     "cash": 990,
     "cur": "у.е.",
