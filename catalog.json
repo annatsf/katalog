@@ -5698,7 +5698,7 @@
    "volt": "48",
    "ph": 1,
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "price": {
     "cash": 430,
     "cur": "у.е.",
@@ -8678,7 +8678,7 @@
    "volt": "24",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no"
+   "avail": "soon"
   },
   {
    "cat": "apt",
@@ -14249,6 +14249,11 @@
      0.153,
      0.15
     ],
+    "vatTiers": [
+     0.173,
+     0.168,
+     0.165
+    ],
     "cur": "$/Вт"
    },
    "ds": "https://drive.google.com/file/d/1dqPofCb2BSGwY3P0pxt1dlCJ3Hmg157U/view?usp=sharing"
@@ -14733,7 +14738,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 946,
+    "cash": 753,
     "cur": "$"
    }
   },
@@ -14783,7 +14788,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1559,
+    "cash": 1398,
     "cur": "$"
    }
   },
@@ -14852,7 +14857,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1613,
+    "cash": 1559,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1WJygXNdcUWrtCPcCqOQH5CmbOdM6nDnY/view?usp=sharing"
@@ -14908,7 +14913,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1828,
+    "cash": 1844,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
@@ -14922,7 +14927,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1989,
+    "cash": 1952,
     "cur": "$"
    }
   },
@@ -14935,7 +14940,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 2419,
+    "cash": 2108,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1Dq_9rWU3w6A4Cm4MXoC3zxrmno9D1mUF/view?usp=sharing"
@@ -14972,7 +14977,7 @@
    "ph": 3,
    "hv": true,
    "price": {
-    "cash": 2581,
+    "cash": 2473,
     "vat": 3118,
     "cur": "$"
    }
@@ -15023,7 +15028,7 @@
    "ph": 3,
    "hv": true,
    "price": {
-    "cash": 7043,
+    "cash": 6882,
     "cur": "$"
    }
   },
@@ -16457,7 +16462,7 @@
   {
    "cat": "apt",
    "kind": "bat",
-   "model": "MUST LP15-12100, 12V 100Ah, 10.5 кг, LiFePO4, тільки в комплекті з інвертором",
+   "model": "MUST LP15-12100, 12V 100Ah, 10.5 кг, LiFePO4",
    "kw": null,
    "kwh": 1.2,
    "volt": "12",
@@ -16472,7 +16477,7 @@
   {
    "cat": "apt",
    "kind": "bat",
-   "model": "MUST LP16-24100, 25.6V 100Ah, 23 кг, LiFePO4, тільки в комплекті з інвертором",
+   "model": "MUST LP16-24100, 25.6V 100Ah, 23 кг, LiFePO4",
    "kw": null,
    "kwh": 2.56,
    "volt": "24",
@@ -16487,7 +16492,7 @@
   {
    "cat": "apt",
    "kind": "bat",
-   "model": "MUST LP16-24200, 25.6V 200Ah, 45 кг, LiFePO4, тільки в комплекті з інвертором",
+   "model": "MUST LP16-24200, 25.6V 200Ah, 45 кг, LiFePO4",
    "kw": null,
    "kwh": 5.12,
    "volt": "24",
@@ -16495,14 +16500,14 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 770,
+    "cash": 730,
     "cur": "$"
    }
   },
   {
    "cat": "apt",
    "kind": "bat",
-   "model": "MUST LP16-48100 48V 100Ah, 44 кг, LiFePO4, тільки в комплекті з інвертором",
+   "model": "MUST LP16-48100 48V 100Ah, 44 кг, LiFePO4",
    "kw": null,
    "kwh": 4.8,
    "volt": "48",
@@ -16522,7 +16527,7 @@
    "kwh": 2.56,
    "hv": false,
    "price": {
-    "cash": 400,
+    "cash": 390,
     "cur": "$"
    }
   },
@@ -16534,7 +16539,7 @@
    "kwh": 7.17,
    "hv": false,
    "price": {
-    "cash": 920,
+    "cash": 880,
     "cur": "$"
    }
   },
@@ -16618,7 +16623,7 @@
    "kwh": 14.34,
    "hv": false,
    "price": {
-    "cash": 1650,
+    "cash": 1600,
     "cur": "$"
    }
   },
@@ -16709,7 +16714,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 620,
+    "cash": 590,
     "cur": "$"
    }
   },
@@ -16724,7 +16729,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 990,
+    "cash": 952,
     "cur": "$"
    }
   },
