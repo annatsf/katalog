@@ -6954,9 +6954,9 @@
    "sup": "YugTorg",
    "avail": "yes",
    "price": {
-    "cash": 240,
+    "cash": 230,
     "cur": "у.е.",
-    "vat": 290
+    "vat": 280
    }
   },
   {
@@ -16255,21 +16255,6 @@
   {
    "cat": "apt",
    "kind": "inv",
-   "model": "MUST PV19-4024 EXP 4 кВт 24 В",
-   "kw": 4,
-   "kwh": null,
-   "volt": "24",
-   "ph": 1,
-   "sup": "Avtonomka",
-   "avail": "yes",
-   "price": {
-    "cash": 290,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
    "model": "MUST PV18-4024 PRO 4 кВт 24 В Wi-Fi",
    "kw": 4,
    "kwh": null,
@@ -16306,7 +16291,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 495,
+    "cash": 500,
     "cur": "$"
    }
   },
@@ -16319,7 +16304,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1100,
+    "cash": 1090,
     "cur": "$"
    }
   },
@@ -16358,7 +16343,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 700,
+    "cash": 670,
     "cur": "$"
    }
   },
@@ -16527,7 +16512,7 @@
    "kwh": 2.56,
    "hv": false,
    "price": {
-    "cash": 390,
+    "cash": 400,
     "cur": "$"
    }
   },
@@ -16575,7 +16560,7 @@
    "kwh": 10.55,
    "hv": false,
    "price": {
-    "cash": 1290,
+    "cash": 1230,
     "cur": "$"
    }
   },
@@ -16654,17 +16639,6 @@
   {
    "cat": "apt",
    "kind": "ess",
-   "model": "Must HBP19-3524 VPM 3 кВт 25.6V 125Ah",
-   "kw": 3,
-   "kwh": 3.2,
-   "volt": "24",
-   "ph": 1,
-   "sup": "Avtonomka",
-   "avail": "soon"
-  },
-  {
-   "cat": "apt",
-   "kind": "ess",
    "model": "MUST HBP19-5548 VPM 2в1 5.5 кВт 5120 Втг",
    "kw": 5.5,
    "kwh": 5.12,
@@ -16686,7 +16660,11 @@
    "volt": null,
    "ph": 1,
    "sup": "Avtonomka",
-   "avail": "yes"
+   "avail": "yes",
+   "price": {
+    "cash": 600,
+    "cur": "$"
+   }
   },
   {
    "cat": "apt",
@@ -16732,61 +16710,6 @@
     "cash": 952,
     "cur": "$"
    }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Ремкомплект для Must PV18-6248 PRO",
-   "kw": 6.2,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
-   "sup": "Avtonomka",
-   "avail": "soon"
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Ремкомплект для Must PV18-2012 PRO",
-   "kw": 2,
-   "kwh": null,
-   "volt": "12",
-   "ph": 1,
-   "sup": "Avtonomka",
-   "avail": "soon"
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Ремкомплект для Must PV19-4024 EXP",
-   "kw": 4,
-   "kwh": null,
-   "volt": "24",
-   "ph": 1,
-   "sup": "Avtonomka",
-   "avail": "soon"
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Ремкомплект для Must PV19-6048 EXP",
-   "kw": 6,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
-   "sup": "Avtonomka",
-   "avail": "soon"
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
-   "model": "Ремкомплект для Must PV18-1512VPM II",
-   "kw": 1.5,
-   "kwh": null,
-   "volt": "12",
-   "ph": 1,
-   "sup": "Avtonomka",
-   "avail": "soon"
   },
   {
    "cat": "apt",
