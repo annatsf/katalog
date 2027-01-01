@@ -16218,7 +16218,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 230,
+    "cash": 225,
     "cur": "$"
    }
   },
@@ -16248,7 +16248,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 220,
+    "cash": 210,
     "cur": "$"
    }
   },
@@ -16263,7 +16263,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 290,
+    "cash": 280,
     "cur": "$"
    }
   },
@@ -16278,7 +16278,7 @@
    "sup": "Avtonomka",
    "avail": "yes",
    "price": {
-    "cash": 392,
+    "cash": 380,
     "cur": "$"
    }
   },
@@ -16291,7 +16291,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 500,
+    "cash": 450,
     "cur": "$"
    }
   },
